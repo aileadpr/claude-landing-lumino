@@ -2,6 +2,16 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<script>
+/* Auto-translation: picks the language from the visitor's browser (or ?lang=xx, or the selector) */
+(function(){var L=["bg","cs","da","de","el","en","es","et","fi","fr","hr","hu","it","lt","lv","nl","no","pl","pt","ro","sk","sl","sv"];
+function n(c){c=String(c||"").toLowerCase().split(/[-_]/)[0];if(c==="nb"||c==="nn")c="no";return L.indexOf(c)>=0?c:null}
+var l=null;try{l=n(localStorage.getItem("lang"))}catch(e){}
+if(!l){try{l=n(new URLSearchParams(location.search).get("lang"))}catch(e){}}
+if(!l){var a=(navigator.languages&&navigator.languages.length)?navigator.languages:[navigator.language||"en"];for(var i=0;i<a.length&&!l;i++)l=n(a[i])}
+l=l||"en";window.LANG=l;window.LANGS=L;document.documentElement.lang=l;
+if(l!=="en")document.write('<script src="i18n/'+l+'.js?v=1"><\/script>');})();
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Hero Humidifier</title>
 <meta name="description" content="Collectible hero humidifiers with illuminated bases.">
@@ -361,7 +371,8 @@ if (window.FB_PIXEL_ID) { fbq('init', window.FB_PIXEL_ID); fbq('track', 'PageVie
   .pb{border:1px solid var(--line);background:#fff;border-radius:6px;padding:4px 9px;font-weight:800;font-size:12px;letter-spacing:.3px;color:#1a1f36}
   .pb.visa{color:#1a1f71;font-style:italic}.pb.mc{color:#eb001b}.pb.ap{color:#000}.pb.amex{color:#fff;background:#2e77bc;border-color:#2e77bc}
 
-:root{--accent:#d62839;--accent2:#f0545f;--bg2:#f6f6f4;--line:#e6e4e0}.character-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.character img{width:100%;aspect-ratio:1;object-fit:contain}.character.active{border:2px solid var(--accent)}.character{background:white;border:1px solid var(--line);border-radius:12px;padding:10px;font:inherit;font-weight:700}.order-card select[hidden]{display:none}</style></head><body><div class="announce">🔥 Buy 1, get 1 FREE · 🚚 Tracked shipping · ✅ 30-day returns · 🛡️ 2-year legal guarantee</div>
+:root{--accent:#d62839;--accent2:#f0545f;--bg2:#f6f6f4;--line:#e6e4e0}.character-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.character img{width:100%;aspect-ratio:1;object-fit:contain}.character.active{border:2px solid var(--accent)}.character{background:white;border:1px solid var(--line);border-radius:12px;padding:10px;font:inherit;font-weight:700}.order-card select[hidden]{display:none}.lang-bar{display:flex;justify-content:flex-end;align-items:center;gap:6px;padding:6px 16px;font-size:13px;background:#fff;border-bottom:1px solid var(--line)}.lang-bar select{width:auto;font:inherit;font-size:13px;padding:4px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;color:inherit}</style></head><body><div class="announce">🔥 Buy 1, get 1 FREE · 🚚 Tracked shipping · ✅ 30-day returns · 🛡️ 2-year legal guarantee</div>
+<div class="lang-bar"><span aria-hidden="true">🌐</span><select id="langSel" aria-label="Language"></select></div>
 <header class="hero"><div class="wrap hero-grid"><div><div class="img-slot" data-img="hero"></div><div style="display:flex;gap:12px;margin-top:12px"><button type="button" onclick="pick('iron')">Iron Man</button><button type="button" onclick="pick('doom')">Doctor Doom</button><button type="button" onclick="box()">In the box</button></div></div><div><div class="rating">Armored Collection · Two characters</div><h1>Bring your hero <span class="accent">to life.</span></h1><p class="lead">A detailed collectible figure with illuminated base and drifting mist for your desk, shelf or bedside.</p><div class="price-row"><span class="price" data-price></span><span class="compare" data-compare></span><span class="save" data-save></span></div><ul class="checks"><li>Collectible character design</li><li>Ultrasonic mist</li><li>Illuminated display base</li><li>Remote control and USB power</li></ul><button class="btn buy" data-cta="hero">Buy now →</button><div class="trust-row"><div>🚚 Tracked shipping</div><div>🔒 Secure checkout</div></div></div></div></header>
 <section class="problem"><div class="wrap center"><h2>Turn an ordinary desk into a hero display</h2><p class="muted">Why settle for a plain humidifier or a static figure? Combine collectible design, ambient light and visible mist in one centerpiece.</p><div class="pain-grid"><div class="pain">Bring personality to your desk</div><div class="pain">Add ambient lighting</div><div class="pain">Display your favorite character</div><div class="pain">A gift for collectors</div></div><div class="cta-block"><button class="btn buy">Get yours →</button></div></div></section>
 <section><div class="wrap center"><h2>Designed to stand out</h2><div class="feat-grid"><div class="feat"><h3>Mist</h3><p>Ultrasonic mist</p></div><div class="feat"><h3>Lighting</h3><p>Glowing display base</p></div><div class="feat"><h3>Design</h3><p>Detailed sculpted figure</p></div><div class="feat"><h3>Control</h3><p>Remote control</p></div><div class="feat"><h3>Power</h3><p>USB power</p></div><div class="feat"><h3>Collection</h3><p>Two character options</p></div></div></div></section>
@@ -466,7 +477,25 @@ const CONFIG = {
 /* ================================================================== */
 
 const $ = s => document.querySelector(s), $$ = s => document.querySelectorAll(s);
-const money = n => n == null ? "See checkout" : CONFIG.CURRENCY + n.toFixed(2);
+
+// ---- translations: window.I18N is loaded in <head> for the visitor's language (English = no file) ----
+const LANG = window.LANG || "en";
+const LOCALE = LANG === "no" ? "nb" : LANG;
+const t = s => (window.I18N && window.I18N[s]) || s;
+const CC = { Italy:"IT", Austria:"AT", Belgium:"BE", Bulgaria:"BG", Croatia:"HR", Cyprus:"CY", Czechia:"CZ", Denmark:"DK", Estonia:"EE", Finland:"FI", France:"FR", Germany:"DE", Greece:"GR", Hungary:"HU", Ireland:"IE", Latvia:"LV", Lithuania:"LT", Luxembourg:"LU", Malta:"MT", Netherlands:"NL", Norway:"NO", Poland:"PL", Portugal:"PT", Romania:"RO", Slovakia:"SK", Slovenia:"SI", Spain:"ES", Sweden:"SE", "United Kingdom":"GB" };
+const LANG_COUNTRY = { it:"Italy", de:"Germany", fr:"France", es:"Spain", pt:"Portugal", nl:"Netherlands", pl:"Poland", ro:"Romania", sv:"Sweden", da:"Denmark", no:"Norway", fi:"Finland", cs:"Czechia", sk:"Slovakia", hu:"Hungary", el:"Greece", bg:"Bulgaria", hr:"Croatia", sl:"Slovenia", et:"Estonia", lv:"Latvia", lt:"Lithuania" };
+const LANG_NAMES = { bg:"Български", cs:"Čeština", da:"Dansk", de:"Deutsch", el:"Ελληνικά", en:"English", es:"Español", et:"Eesti", fi:"Suomi", fr:"Français", hr:"Hrvatski", hu:"Magyar", it:"Italiano", lt:"Lietuvių", lv:"Latviešu", nl:"Nederlands", no:"Norsk", pl:"Polski", pt:"Português", ro:"Română", sk:"Slovenčina", sl:"Slovenščina", sv:"Svenska" };
+// country names shown in the visitor's language; the value sent with the order stays in English
+const countryName = (() => { try { const dn = new Intl.DisplayNames([LOCALE], { type: "region" }); return n => { const c = CC[n], v = c && dn.of(c); return v && v !== c ? v : n; }; } catch(_) { return n => n; } })();
+// preselected country: browser region (e.g. de-AT → Austria), else the main country of the language, else the first one
+const DEFAULT_COUNTRY = (() => {
+  const byCode = Object.fromEntries(Object.entries(CC).map(([n, c]) => [c, n]));
+  const langs = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || ""];
+  for (const l of langs) { const r = String(l).split(/[-_]/)[1]; const n = r && byCode[r.toUpperCase()]; if (n && CONFIG.COUNTRIES.includes(n)) return n; }
+  const n = LANG_COUNTRY[LANG];
+  return n && CONFIG.COUNTRIES.includes(n) ? n : CONFIG.COUNTRIES[0];
+})();
+const money = n => n == null ? t("See checkout") : CONFIG.CURRENCY + n.toFixed(2);
 const FB_MAP = { ViewContent: "ViewContent", InitiateCheckout: "InitiateCheckout", AddPaymentInfo: "AddPaymentInfo", SubmitForm: "Lead" };
 const ttq_ = (ev, data) => { try { if (window.ttq) window.ttq.track(ev, data || {}); } catch(e){} try { if (window.fbq && window.FB_PIXEL_ID) { if (FB_MAP[ev]) fbq("track", FB_MAP[ev], data || {}); else fbq("trackCustom", ev, data || {}); } } catch(e){} };
 
@@ -485,17 +514,17 @@ $$("[data-img]").forEach(slot => {
   if (url) { slot.classList.add("has-img"); slot.innerHTML = `<img src="${url}" alt="Hero Humidifier" loading="${slot.dataset.img === 'hero' ? 'eager' : 'lazy'}">`; }
 });
 
-$("#specs").innerHTML = CONFIG.SPECS.map(([k, v]) => `<div><span>${k}</span><span>${v}</span></div>`).join("");
-$("#country").innerHTML = CONFIG.COUNTRIES.map((c, i) => `<option ${i === 0 ? "selected" : ""}>${c}</option>`).join("");
+$("#specs").innerHTML = CONFIG.SPECS.map(([k, v]) => `<div><span>${t(k)}</span><span>${t(v)}</span></div>`).join("");
+$("#country").innerHTML = [...CONFIG.COUNTRIES].sort((a, b) => countryName(a).localeCompare(countryName(b), LOCALE)).map(c => `<option value="${c}" ${c === DEFAULT_COUNTRY ? "selected" : ""}>${countryName(c)}</option>`).join("");
 $("#qtyOpts").innerHTML = CONFIG.OPTIONS.map((o, i) => `
   <label><input type="radio" name="qty" value="${i}" ${i === 0 ? "checked" : ""}>
-    <b>${o.label}</b><small>${money(o.price)}${o.badge ? " · " + o.badge : ""}</small></label>`).join("");
+    <b>${t(o.label)}</b><small>${money(o.price)}${o.badge ? " · " + o.badge : ""}</small></label>`).join("");
 if (CONFIG.OPTIONS.length === 1) $("#qtyOpts").style.gridTemplateColumns = "1fr";
 
 function updateSummary(){
   const o = CONFIG.OPTIONS[+document.querySelector("input[name=qty]:checked").value];
   $("#sumSub").textContent = money(o.price);
-  $("#sumShip").textContent = CONFIG.SHIPPING_COST ? money(CONFIG.SHIPPING_COST) : "Free";
+  $("#sumShip").textContent = CONFIG.SHIPPING_COST ? money(CONFIG.SHIPPING_COST) : t("Free");
   $("#sumTot").textContent = money(o.price == null ? null : o.price + CONFIG.SHIPPING_COST);
   return o;
 }
@@ -533,7 +562,7 @@ $("#orderForm").addEventListener("submit", async e => {
     if (bad) ok = false;
   });
   if (!ok) {
-    err.textContent = "Please fill in all required fields correctly.";
+    err.textContent = t("Please fill in all required fields correctly.");
     err.style.display = "block";
     f.querySelector(".err")?.scrollIntoView({ behavior: "smooth", block: "center" });
     return;
@@ -541,7 +570,7 @@ $("#orderForm").addEventListener("submit", async e => {
   err.style.display = "none";
 
   const opt = updateSummary();
-  if (!opt.lumino) { err.textContent = "Checkout is temporarily unavailable. Please try again in a few minutes."; err.style.display = "block"; return; }
+  if (!opt.lumino) { err.textContent = t("Checkout is temporarily unavailable. Please try again in a few minutes."); err.style.display = "block"; return; }
 
   const data = Object.fromEntries(new FormData(f).entries());
   const payload = {
@@ -560,7 +589,7 @@ $("#orderForm").addEventListener("submit", async e => {
   };
 
   const btn = $("#submitBtn");
-  btn.disabled = true; btn.textContent = "Redirecting to secure payment…";
+  btn.disabled = true; btn.textContent = t("Redirecting to secure payment…");
   ttq_("SubmitForm");
   ttq_("AddPaymentInfo", { value: payload.total, currency: "USD" });
   try { localStorage.setItem("last_order", JSON.stringify(payload)); } catch(_) {}
@@ -573,11 +602,11 @@ $("#orderForm").addEventListener("submit", async e => {
       fd.append("_captcha", "false");
       // automatic email to the customer right after the form: payment link if not completed
       fd.append("_autoresponse",
-        "Hi " + payload.first_name + ",\n\n" +
-        "thank you for your order request " + payload.order_id + " (" + opt.label + " – $" + (payload.total == null ? "See checkout" : payload.total.toFixed(2)) + ").\n\n" +
-        "If your payment didn't go through, your offer is still reserved. You can complete your order here:\n" + opt.lumino + "\n\n" +
-        "If you have already paid, no action is needed: you'll receive your tracking number by email as soon as your order ships.\n\n" +
-        "Any questions? Just reply to this email.\n\nCustomer Service");
+        t("Hi") + " " + payload.first_name + ",\n\n" +
+        t("thank you for your order request") + " " + payload.order_id + " (" + t(opt.label) + " – $" + (payload.total == null ? t("See checkout") : payload.total.toFixed(2)) + ").\n\n" +
+        t("If your payment didn't go through, your offer is still reserved. You can complete your order here:") + "\n" + opt.lumino + "\n\n" +
+        t("If you have already paid, no action is needed: you'll receive your tracking number by email as soon as your order ships.") + "\n\n" +
+        t("Any questions? Just reply to this email.") + "\n\n" + t("Customer Service"));
       Object.entries(payload).forEach(([k, v]) => fd.append(k, v == null ? "" : String(v)));
       await Promise.race([
         fetch(CONFIG.WEBHOOK_URL, { method: "POST", mode: "no-cors", keepalive: true, body: fd }),
@@ -587,6 +616,20 @@ $("#orderForm").addEventListener("submit", async e => {
   }
   window.location.href = opt.lumino;
 });
+
+// ---- apply translations to the page text + language selector ----
+if (window.I18N) {
+  const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT), nodes = [];
+  while (w.nextNode()) nodes.push(w.currentNode);
+  nodes.forEach(n => {
+    const p = n.parentNode && n.parentNode.nodeName;
+    if (p === "SCRIPT" || p === "STYLE" || p === "OPTION") return;
+    const k = n.nodeValue.trim(), v = k && window.I18N[k];
+    if (v) n.nodeValue = n.nodeValue.replace(k, () => v);
+  });
+}
+$("#langSel").innerHTML = (window.LANGS || ["en"]).map(l => `<option value="${l}" ${l === LANG ? "selected" : ""}>${LANG_NAMES[l] || l}</option>`).join("");
+$("#langSel").addEventListener("change", e => { try { localStorage.setItem("lang", e.target.value); } catch(_) {} location.reload(); });
 </script>
 
 <!-- ==================================================================
