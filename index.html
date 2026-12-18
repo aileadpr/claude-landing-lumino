@@ -4,17 +4,11 @@
 <meta charset="UTF-8">
 <script>
 /* Auto-translation: picks the language from the visitor's browser (or ?lang=xx, or the selector) */
-(function(){var L=["bg","cs","da","de","el","en","es","et","fi","fr","hr","hu","it","lt","lv","nl","no","pl","pt","ro","sk","sl","sv"];
-function n(c){c=String(c||"").toLowerCase().split(/[-_]/)[0];if(c==="nb"||c==="nn")c="no";return L.indexOf(c)>=0?c:null}
-var l=null;try{l=n(localStorage.getItem("lang"))}catch(e){}
-if(!l){try{l=n(new URLSearchParams(location.search).get("lang"))}catch(e){}}
-if(!l){var a=(navigator.languages&&navigator.languages.length)?navigator.languages:[navigator.language||"en"];for(var i=0;i<a.length&&!l;i++)l=n(a[i])}
-l=l||"en";window.LANG=l;window.LANGS=L;document.documentElement.lang=l;
-if(l!=="en")document.write('<script src="i18n/'+l+'.js?v=1"><\/script>');})();
+window.LANG="en";window.LANGS=["en"];document.documentElement.lang="en";
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Hero Humidifier</title>
-<meta name="description" content="Collectible hero humidifiers with illuminated bases.">
+<title>Christmas Hologram Lights</title>
+<meta name="description" content="Glowing 3D hologram-style Christmas characters for your yard: Santa, Snowman and Reindeer.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -371,16 +365,16 @@ if (window.FB_PIXEL_ID) { fbq('init', window.FB_PIXEL_ID); fbq('track', 'PageVie
   .pb{border:1px solid var(--line);background:#fff;border-radius:6px;padding:4px 9px;font-weight:800;font-size:12px;letter-spacing:.3px;color:#1a1f36}
   .pb.visa{color:#1a1f71;font-style:italic}.pb.mc{color:#eb001b}.pb.ap{color:#000}.pb.amex{color:#fff;background:#2e77bc;border-color:#2e77bc}
 
-:root{--accent:#d62839;--accent2:#f0545f;--bg2:#f6f6f4;--line:#e6e4e0}.character-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.character img{width:100%;aspect-ratio:1;object-fit:contain}.character.active{border:2px solid var(--accent)}.character{background:white;border:1px solid var(--line);border-radius:12px;padding:10px;font:inherit;font-weight:700}.order-card select[hidden]{display:none}.lang-bar{display:flex;justify-content:flex-end;align-items:center;gap:6px;padding:6px 16px;font-size:13px;background:#fff;border-bottom:1px solid var(--line)}.lang-bar select{width:auto;font:inherit;font-size:13px;padding:4px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;color:inherit}</style></head><body><div class="announce">🔥 Buy 1, get 1 FREE · 🚚 Tracked shipping · ✅ 30-day returns · 🛡️ 2-year legal guarantee</div>
+:root{--accent:#d62839;--accent2:#f0545f;--bg2:#f6f6f4;--line:#e6e4e0}.character-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.character img{width:100%;aspect-ratio:1;object-fit:contain}.character.active{border:2px solid var(--accent)}.character{background:white;border:1px solid var(--line);border-radius:12px;padding:10px;font:inherit;font-weight:700}.order-card select[hidden]{display:none}.character-grid{grid-template-columns:repeat(3,1fr)}.character img{aspect-ratio:3/4;object-fit:cover}.thumbs{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:12px}.thumbs button{padding:0;border:2px solid var(--line);border-radius:10px;overflow:hidden;background:#fff;cursor:pointer;aspect-ratio:1}.thumbs button.active{border-color:var(--accent)}.thumbs img{width:100%;height:100%;object-fit:cover;display:block}.img-slot img{object-fit:cover;padding:0}.lang-bar{display:none;justify-content:flex-end;align-items:center;gap:6px;padding:6px 16px;font-size:13px;background:#fff;border-bottom:1px solid var(--line)}.lang-bar select{width:auto;font:inherit;font-size:13px;padding:4px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;color:inherit}</style></head><body><div class="announce">🎄 Buy 1, get 1 FREE · 🚚 Tracked shipping · ✅ 30-day returns · 🛡️ 2-year legal guarantee</div>
 <div class="lang-bar"><span aria-hidden="true">🌐</span><select id="langSel" aria-label="Language"></select></div>
-<header class="hero"><div class="wrap hero-grid"><div><div class="img-slot" data-img="hero"></div><div style="display:flex;gap:12px;margin-top:12px"><button type="button" onclick="pick('iron')">Iron Man</button><button type="button" onclick="pick('doom')">Doctor Doom</button><button type="button" onclick="box()">In the box</button></div></div><div><div class="rating">Armored Collection · Two characters</div><h1>Bring your hero <span class="accent">to life.</span></h1><p class="lead">A detailed collectible figure with illuminated base and drifting mist for your desk, shelf or bedside.</p><div class="price-row"><span class="price" data-price></span><span class="compare" data-compare></span><span class="save" data-save></span></div><ul class="checks"><li>Collectible character design</li><li>Ultrasonic mist</li><li>Illuminated display base</li><li>Remote control and USB power</li></ul><button class="btn buy" data-cta="hero">Buy now →</button><div class="trust-row"><div>🚚 Tracked shipping</div><div>🔒 Secure checkout</div></div></div></div></header>
-<section class="problem"><div class="wrap center"><h2>Turn an ordinary desk into a hero display</h2><p class="muted">Why settle for a plain humidifier or a static figure? Combine collectible design, ambient light and visible mist in one centerpiece.</p><div class="pain-grid"><div class="pain">Bring personality to your desk</div><div class="pain">Add ambient lighting</div><div class="pain">Display your favorite character</div><div class="pain">A gift for collectors</div></div><div class="cta-block"><button class="btn buy">Get yours →</button></div></div></section>
-<section><div class="wrap center"><h2>Designed to stand out</h2><div class="feat-grid"><div class="feat"><h3>Mist</h3><p>Ultrasonic mist</p></div><div class="feat"><h3>Lighting</h3><p>Glowing display base</p></div><div class="feat"><h3>Design</h3><p>Detailed sculpted figure</p></div><div class="feat"><h3>Control</h3><p>Remote control</p></div><div class="feat"><h3>Power</h3><p>USB power</p></div><div class="feat"><h3>Collection</h3><p>Two character options</p></div></div></div></section>
-<section style="background:var(--bg2)"><div class="wrap split "><div class="img-slot" data-img="whitenight"></div><div><h2>Iron Man</h2><p>The iconic red and gold armor makes a striking centerpiece. Mist rises from the raised palm while the illuminated base adds atmosphere to your gaming setup, office or bedside.</p><button class="btn buy">Buy now →</button></div></div></section><section ><div class="wrap split rev"><div class="img-slot" data-img="black"></div><div><h2>Doctor Doom</h2><p>Bring a darker aesthetic to your collection with Doctor Doom’s armored silhouette, green cloak and illuminated base. A display piece that comes alive when the mist is switched on.</p><button class="btn buy">Buy now →</button></div></div></section><section style="background:var(--bg2)"><div class="wrap split "><div class="img-slot" data-img="blacknight"></div><div><h2>What's in the box?</h2><p>Figure, remote control, USB cable, manual and gift box.</p><button class="btn buy">Buy now →</button></div></div></section>
-<section><div class="wrap"><h2 class="center">A collectible with a purpose</h2><table class="cmp"><tr><th></th><th class="us">Hero humidifier</th><th>Basic figure</th></tr><tr><td>Mist function</td><td class="us y">✓</td><td>—</td></tr><tr><td>Illuminated base</td><td class="us y">✓</td><td>—</td></tr><tr><td>Remote control</td><td class="us y">✓</td><td>—</td></tr></table></div></section>
+<header class="hero"><div class="wrap hero-grid"><div><div class="img-slot" data-img="hero"></div><div class="thumbs"><button type="button" class="active" onclick="show('trio.webp',this)"><img src="trio.webp" alt="" loading="lazy"></button><button type="button" class="" onclick="show('santa-path.webp',this)"><img src="santa-path.webp" alt="" loading="lazy"></button><button type="button" class="" onclick="show('reindeer-yard.webp',this)"><img src="reindeer-yard.webp" alt="" loading="lazy"></button><button type="button" class="" onclick="show('hologram.webp',this)"><img src="hologram.webp" alt="" loading="lazy"></button><button type="button" class="" onclick="show('styles.webp',this)"><img src="styles.webp" alt="" loading="lazy"></button></div></div><div><div class="rating">🎄 Holiday Collection · 3 characters</div><h1>Light up your yard with <span class="accent">Christmas magic.</span></h1><p class="lead">Glowing 3D hologram-style characters that seem to float above your lawn. Stake them in the ground and welcome every guest with Santa, the Snowman and the Reindeer.</p><div class="price-row"><span class="price" data-price></span><span class="compare" data-compare></span><span class="save" data-save></span></div><ul class="checks"><li>3D hologram-style glow effect</li><li>3 festive characters: Santa, Snowman, Reindeer</li><li>Weather-resistant for outdoor use</li><li>Simple ground-stake setup</li></ul><button class="btn buy" data-cta="hero">Buy now →</button><div class="trust-row"><div>🚚 Tracked shipping</div><div>🔒 Secure checkout</div></div></div></div></header>
+<section class="problem"><div class="wrap center"><h2>Make your home the one everyone stops to look at</h2><p class="muted">String lights are everywhere. A glowing character floating above the snow is what people remember.</p><div class="pain-grid"><div class="pain">A warm welcome for every guest</div><div class="pain">A front yard that stands out</div><div class="pain">Characters kids love</div><div class="pain">A gift for Christmas lovers</div></div><div class="cta-block"><button class="btn buy">Get yours →</button></div></div></section>
+<section><div class="wrap center"><h2>Designed to stand out</h2><div class="feat-grid"><div class="feat"><h3>Effect</h3><p>3D hologram-style glow</p></div><div class="feat"><h3>Characters</h3><p>Santa, Snowman, Reindeer</p></div><div class="feat"><h3>Outdoor</h3><p>Snow ready and water resistant</p></div><div class="feat"><h3>Setup</h3><p>Ground stake, ready in minutes</p></div><div class="feat"><h3>Placement</h3><p>Yard, pathway or doorstep</p></div><div class="feat"><h3>Gift</h3><p>A festive present idea</p></div></div></div></section>
+<section style="background:var(--bg2)"><div class="wrap split"><div class="img-slot" data-img="hologram"></div><div><h2>An eye-catching 3D glow</h2><p>Each character lights up from its base with a warm golden glow, with details you notice from the street: Santa's gift, the snowman's scarf, the reindeer's bells.</p><button class="btn buy">Buy now →</button></div></div></section><section><div class="wrap split rev"><div class="img-slot" data-img="path"></div><div><h2>Line your pathway</h2><p>Place several along the walkway to guide guests to your door, or set one beside the entrance.</p><button class="btn buy">Buy now →</button></div></div></section><section style="background:var(--bg2)"><div class="wrap split"><div class="img-slot" data-img="yard"></div><div><h2>Bring the lawn to life</h2><p>On grass or in the snow, the characters turn an empty yard into a Christmas scene.</p><button class="btn buy">Buy now →</button></div></div></section><section><div class="wrap split rev"><div class="img-slot" data-img="weather"></div><div><h2>Made for winter nights</h2><p>Snow ready, water resistant and durable: built to stay outside through the holiday season.</p><button class="btn buy">Buy now →</button></div></div></section><section style="background:var(--bg2)"><div class="wrap split"><div class="img-slot" data-img="styles"></div><div><h2>Choose your character</h2><p>Santa, Snowman or Reindeer. Mix them in the same order for a complete scene.</p><button class="btn buy">Buy now →</button></div></div></section>
+<section><div class="wrap"><h2 class="center">More than ordinary Christmas lights</h2><table class="cmp"><tr><th></th><th class="us">Hologram lights</th><th>String lights</th></tr><tr><td>Glowing 3D-style character</td><td class="us y">✓</td><td>—</td></tr><tr><td>Stands on its own in the yard</td><td class="us y">✓</td><td>—</td></tr><tr><td>No hanging or ladders</td><td class="us y">✓</td><td>—</td></tr></table></div></section>
 <section style="background:var(--bg2)"><div class="wrap"><h2 class="center">Specifications</h2><div class="specs" id="specs"></div></div></section>
 <section style="background:var(--bg2)"><div class="wrap"><h2 class="center">Order with <span class="accent">confidence</span></h2><div class="guar-grid"><div class="guar"><div class="ico">✅</div><div><h3>30-day returns</h3><p>Return unused items in their original packaging within 30 days of delivery, subject to the return policy.</p></div></div><div class="guar"><div class="ico">🛡️</div><div><h3>2-year legal guarantee</h3><p>EU consumers are covered by the applicable legal guarantee of conformity.</p></div></div><div class="guar"><div class="ico">🔄</div><div><h3>Faulty or damaged item?</h3><p>Contact customer support to arrange an appropriate remedy under your consumer rights.</p></div></div><div class="guar"><div class="ico">🚚</div><div><h3>Tracked shipping</h3><p>Follow your shipment using your tracking number once dispatched.</p></div></div><div class="guar"><div class="ico">🔒</div><div><h3>Secure checkout</h3><p>Complete your payment through Lumino.</p></div></div><div class="guar"><div class="ico">💬</div><div><h3>Customer support</h3><p>Need help with your order? Contact our support team.</p></div></div></div><div class="cta-block"><button class="btn buy">Buy now →</button></div></div></section>
-<section style="background:var(--bg2)"><div class="wrap" style="max-width:760px"><h2 class="center">FAQ</h2><div class="faq"><details><summary>Which characters are available?</summary><p>Iron Man and Doctor Doom.</p></details><details><summary>What is included?</summary><p>Humidifier, remote, USB cable, manual and gift box.</p></details><details><summary>Can I choose two characters?</summary><p>Choose your first character and specify the second in delivery notes.</p></details><details><summary>How do I use it?</summary><p>Fill the water tank according to the included manual, connect the USB power cable and use the remote control.</p></details><details><summary>Where can I place it?</summary><p>Use a stable, level surface away from electronics and follow the included safety instructions.</p></details><details><summary>How can I track my order?</summary><p>Use the Track your order link in the footer once your shipment has been dispatched.</p></details></div></div></section>
+<section style="background:var(--bg2)"><div class="wrap" style="max-width:760px"><h2 class="center">FAQ</h2><div class="faq"><details><summary>Which characters are available?</summary><p>Santa, Snowman and Reindeer.</p></details><details><summary>Can I choose different characters in one order?</summary><p>Yes. Choose your first character and write the others in the delivery notes.</p></details><details><summary>Can I use it outdoors?</summary><p>Yes. It is weather-resistant and designed for outdoor use in snow and rain.</p></details><details><summary>How do I set it up?</summary><p>Push the stake into the lawn or soil and switch it on.</p></details><details><summary>Where can I place it?</summary><p>In the yard, along a pathway or near the front door.</p></details><details><summary>How can I track my order?</summary><p>Use the Track your order link in the footer once your shipment has been dispatched.</p></details></div></div></section>
 <!-- ============ ORDER FORM ============ -->
 <section class="order" id="order">
   <div class="wrap">
@@ -388,7 +382,7 @@ if (window.FB_PIXEL_ID) { fbq('init', window.FB_PIXEL_ID); fbq('track', 'PageVie
     <p class="center muted">Fill in your shipping details, then continue to secure payment.</p>
 
     <form class="order-card" id="orderForm" novalidate>
-      <h3>1. Choose your option</h3><label>Character</label><div class="character-grid"><button type="button" class="character active" onclick="pick('iron')"><img src="iron.webp" alt="Iron Man">Iron Man</button><button type="button" class="character" onclick="pick('doom')"><img src="doom.webp" alt="Doctor Doom">Doctor Doom</button></div><select id="color" name="color" required hidden><option>Iron Man</option><option>Doctor Doom</option></select><div class="qty-opts" id="qtyOpts"></div><p class="muted">For two different characters, specify the second in delivery notes.</p><h3>2. Contact</h3>
+      <h3>1. Choose your option</h3><label>Character</label><div class="character-grid"><button type="button" class="character active" onclick="pick('Santa')"><img src="c-santa.webp" alt="Santa">Santa</button><button type="button" class="character" onclick="pick('Snowman')"><img src="c-snowman.webp" alt="Snowman">Snowman</button><button type="button" class="character" onclick="pick('Reindeer')"><img src="c-reindeer.webp" alt="Reindeer">Reindeer</button></div><select id="color" name="color" required hidden><option>Santa</option><option>Snowman</option><option>Reindeer</option></select><div class="qty-opts" id="qtyOpts"></div><p class="muted">For different characters in the same order, write them in the delivery notes.</p><h3>2. Contact</h3>
       <div class="row two">
         <div><label for="firstName">First name *</label><input id="firstName" name="firstName" autocomplete="given-name" required></div>
         <div><label for="lastName">Last name *</label><input id="lastName" name="lastName" autocomplete="family-name" required></div>
@@ -455,11 +449,11 @@ if (window.FB_PIXEL_ID) { fbq('init', window.FB_PIXEL_ID); fbq('track', 'PageVie
    CONFIGURAZIONE: modifica solo questa parte
    ================================================================== */
 const CONFIG = {
-  STORE_NAME: "Your Store",
+  STORE_NAME: "Holiday Glow",
   CURRENCY: "$",
 
   // Offerte. Ogni opzione ha il SUO link di pagamento Lumino.
-  OPTIONS: [{qty:2,label:"Buy 1, get 1 FREE",price:44.90,compare:44.90,lumino:"https://app.lumino.io/buy/22c2ab53-ded3-4ae5-89f1-a4551e7a937d"},{qty:4,label:"Buy 2, get 2 FREE",price:89.90,compare:89.90,lumino:"https://app.lumino.io/buy/649f5988-7e4f-4a2f-9d7f-f86f0c29dd07"}],
+  OPTIONS: [{qty:2,label:"Buy 1, get 1 FREE",price:44.90,compare:44.90,lumino:""},{qty:4,label:"Buy 2, get 2 FREE",price:89.90,compare:89.90,lumino:""}],
   SHIPPING_COST: 0,
 
   COUNTRIES: ["Italy","Austria","Belgium","Bulgaria","Croatia","Cyprus","Czechia","Denmark","Estonia","Finland","France","Germany","Greece","Hungary","Ireland","Latvia","Lithuania","Luxembourg","Malta","Netherlands","Norway","Poland","Portugal","Romania","Slovakia","Slovenia","Spain","Sweden","United Kingdom"],
@@ -467,10 +461,10 @@ const CONFIG = {
   // Dove arrivano i dati del form (Zapier Catch Hook o Google Sheets /exec)
   WEBHOOK_URL: "https://formsubmit.co/ajax/702cbb6ef8df861316dc368824789996",
 
-  IMAGES: {hero:"iron.webp",whitenight:"ironbox.webp",black:"doom.webp",blacknight:"doombox.webp"},
+  IMAGES: {hero:"trio.webp",hologram:"hologram.webp",path:"santa-path.webp",yard:"reindeer-yard.webp",weather:"weather.webp",styles:"styles.webp"},
 
   DELIVERY_DAYS: "5–10",
-  SPECS: [["Type","Collectible humidifier"],["Iron Man tank","300 ml"],["Iron Man runtime","8–10 hours"],["Iron Man power","USB 5V / 2A"],["Iron Man height","Approx. 28 cm"]],
+  SPECS: [["Type","Light-up Christmas yard stake"],["Characters","Santa, Snowman, Reindeer"],["Effect","3D hologram-style glow"],["Use","Outdoor, weather-resistant"],["Installation","Ground stake"]],
 
   LINKS: { privacy:"#", terms:"#", refund:"#", shipping:"#", contact:"#" }
 };
@@ -514,7 +508,7 @@ $("#yr").textContent = new Date().getFullYear();
 
 $$("[data-img]").forEach(slot => {
   const url = CONFIG.IMAGES[slot.dataset.img];
-  if (url) { slot.classList.add("has-img"); slot.innerHTML = `<img src="${url}" alt="Hero Humidifier" loading="${slot.dataset.img === 'hero' ? 'eager' : 'lazy'}">`; }
+  if (url) { slot.classList.add("has-img"); slot.innerHTML = `<img src="${url}" alt="Christmas Hologram Lights" loading="${slot.dataset.img === 'hero' ? 'eager' : 'lazy'}">`; }
 });
 
 $("#specs").innerHTML = CONFIG.SPECS.map(([k, v]) => `<div><span>${t(k)}</span><span>${t(v)}</span></div>`).join("");
@@ -535,7 +529,7 @@ $("#qtyOpts").addEventListener("change", updateSummary);
 updateSummary();
 
 // tracking
-ttq_("ViewContent", { content_name: "Hero Humidifier", value: base.price, currency: "USD" });
+ttq_("ViewContent", { content_name: "Christmas Hologram Lights", value: base.price, currency: "USD" });
 
 // all Buy Now buttons → scroll to form
 $$(".buy").forEach(b => b.addEventListener("click", () => {
@@ -580,7 +574,7 @@ $("#orderForm").addEventListener("submit", async e => {
     order_id: "ORD-" + Date.now().toString(36).toUpperCase(),
     page: location.pathname,
     date: new Date().toISOString(),
-    product: "Hero Humidifier",
+    product: "Christmas Hologram Lights",
     offer: opt.label, color: data.color, quantity: opt.qty, total: opt.price == null ? null : opt.price + CONFIG.SHIPPING_COST,
     first_name: data.firstName, last_name: data.lastName, email: data.email, phone: data.phone,
     address: data.address, address2: data.address2, zip: data.zip, city: data.city,
@@ -653,5 +647,5 @@ $("#langSel").addEventListener("change", e => { try { localStorage.setItem("lang
         "Chi può accedere: Chiunque" → copia l'URL
      4. Incollalo in CONFIG.WEBHOOK_URL
      ================================================================== -->
-<script>let character='iron';function pick(k){character=k;document.querySelectorAll('.character').forEach((b,i)=>b.classList.toggle('active',i===(k==='iron'?0:1)));document.querySelector('[data-img=hero] img').src=k+'.webp';document.querySelector('#color').value=k==='iron'?'Iron Man':'Doctor Doom'}function box(){document.querySelector('[data-img=hero] img').src=character+'box.webp'}document.querySelector('#color').value='Iron Man';</script></body>
+<script>function pick(k){const n=['Santa','Snowman','Reindeer'];document.querySelectorAll('.character').forEach((b,i)=>b.classList.toggle('active',n[i]===k));document.querySelector('#color').value=k}function show(src,b){document.querySelector('[data-img=hero] img').src=src;document.querySelectorAll('.thumbs button').forEach(x=>x.classList.toggle('active',x===b))}document.querySelector('#color').value='Santa';</script></body>
 </html>
