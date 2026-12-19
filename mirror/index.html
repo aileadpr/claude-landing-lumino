@@ -24,7 +24,7 @@ if (window.FB_PIXEL_ID) { fbq('init', window.FB_PIXEL_ID); fbq('track', 'PageVie
 <script>
 !function (w, d, t) {
   w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js",o=n&&n.partner;ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script");n.type="text/javascript",n.async=!0,n.src=r+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};
-  var TT_PIXEL_ID = "";   // <- TikTok pixel ID (empty = pixel off)
+  var TT_PIXEL_ID = "DC6B1UBC77UA3I2IIRE0";   // <- TikTok pixel ID (empty = pixel off)
   if (TT_PIXEL_ID) { ttq.load(TT_PIXEL_ID); ttq.page(); }
 }(window, document, 'ttq');
 </script>
@@ -495,7 +495,7 @@ fetch("https://open.er-api.com/v6/latest/USD").then(r => r.json()).then(d => { i
 $("#country").addEventListener("change", renderPrices);
 
 // tracking
-ttq_("ViewContent", { content_name: "PowderDay Home Ski Simulator", value: base.price, currency: "USD" });
+ttq_("ViewContent", { content_id: "powderday-kit", content_type: "product", content_name: "PowderDay Home Ski Simulator", value: base.price, currency: "USD" });
 
 // all Buy Now buttons → scroll to form
 $$(".buy").forEach(b => b.addEventListener("click", () => {
@@ -513,7 +513,7 @@ heroObs.observe($(".hero")); formObs.observe($("#order"));
 
 // form submit
 let started = false;
-$("#orderForm").addEventListener("focusin", () => { if (!started) { started = true; ttq_("InitiateCheckout", { value: base.price, currency: "USD" }); } });
+$("#orderForm").addEventListener("focusin", () => { if (!started) { started = true; ttq_("InitiateCheckout", { content_id: "powderday-kit", content_type: "product", value: base.price, currency: "USD" }); } });
 
 $("#orderForm").addEventListener("submit", async e => {
   e.preventDefault();
@@ -555,7 +555,7 @@ $("#orderForm").addEventListener("submit", async e => {
   const btn = $("#submitBtn");
   btn.disabled = true; btn.textContent = t("redirecting", "Redirecting to secure payment…");
   ttq_("SubmitForm");
-  ttq_("AddPaymentInfo", { value: payload.total, currency: "USD" });
+  ttq_("AddPaymentInfo", { content_id: "powderday-kit", content_type: "product", value: payload.total, currency: "USD" });
   try { localStorage.setItem("last_order", JSON.stringify(payload)); } catch(_) {}
 
   if (CONFIG.WEBHOOK_URL) {
