@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#0b0b0d">
-<title>Octagon Cage Coffee Table</title>
-<meta name="description" content="Octagon cage coffee table with steel frame, chain-link fence, tempered glass top and RGB LED lighting. Buy 1, get 1 free.">
+<meta name="theme-color" content="#1e88e5">
+<title>Kids Rain Dome Umbrella</title>
+<meta name="description" content="Full-body rain dome umbrella for kids with a fun inflatable topper: Dino, Castle or Race Car. Keeps them dry from head to boots. Free tracked shipping, 30-day returns.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -21,8 +21,8 @@
 
 <style>
   :root{
-    --bg:#0b0b0d; --bg2:#131317; --card:#18181d; --line:#2b2b33;
-    --text:#f4f4f6; --muted:#9d9da8; --accent:#e5141f; --accent2:#a10a12;
+    --bg:#ffffff; --bg2:#eef6ff; --card:#ffffff; --line:#d7e6f7;
+    --text:#14233b; --muted:#5a6b82; --accent:#1e88e5; --accent2:#ff8a1f;
     --ok:#22c55e; --radius:16px;
   }
   *{box-sizing:border-box;margin:0;padding:0}
@@ -36,6 +36,10 @@
   section{padding:56px 0}
   .muted{color:var(--muted)}
   .accent{color:var(--accent)}
+  .designs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 4px}
+  .designs .dz{display:flex;align-items:center;gap:8px;border:2px solid var(--line);background:var(--card);color:var(--text);border-radius:12px;padding:6px 12px 6px 6px;font-weight:600;font-size:14px;cursor:pointer}
+  .designs .dz img{width:38px;height:38px;object-fit:cover;border-radius:8px}
+  .designs .dz.on{border-color:var(--accent);box-shadow:0 0 0 3px rgba(30,136,229,.15)}
 
   /* announcement */
   .announce{background:linear-gradient(90deg,var(--accent2),var(--accent),var(--accent2));color:#fff;font-size:13px;font-weight:600;text-align:center;padding:9px 12px}
@@ -52,9 +56,9 @@
   .cta-block{display:flex;flex-direction:column;align-items:center;margin-top:28px}
 
   /* image slots */
-  .img-slot{position:relative;border-radius:var(--radius);overflow:hidden;background:radial-gradient(circle at 30% 20%,#1e1e24,#111114 70%);border:1px solid var(--line);aspect-ratio:3/4}
+  .img-slot{position:relative;border-radius:var(--radius);overflow:hidden;background:#f3f8fe;border:1px solid var(--line);aspect-ratio:3/4}
   .img-slot img{width:100%;height:100%;object-fit:cover}
-  .img-slot.has-img{background:#111114}
+  .img-slot.has-img{background:#f3f8fe}
   .hero .img-slot{aspect-ratio:1/1}
   .swatches{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
   .sw{flex:1 1 0;min-width:70px;border:2px solid var(--line);border-radius:12px;background:var(--card);padding:6px;cursor:pointer;text-align:center;font:inherit;font-size:12px;font-weight:600;color:var(--text);transition:border-color .15s}
@@ -71,7 +75,7 @@
   .hero-grid{display:grid;gap:28px}
   .rating{display:inline-flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:13px;font-weight:600;margin-bottom:14px}
   .hero h1{font-size:clamp(32px,7vw,52px);margin-bottom:14px}
-  .hero p.lead{font-size:17px;color:#d6d6dc;margin-bottom:18px}
+  .hero p.lead{font-size:17px;color:var(--muted);margin-bottom:18px}
   .price-row{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:18px}
   .price{font-family:Montserrat,sans-serif;font-size:44px;font-weight:800}
   .compare{font-size:20px;color:var(--muted);text-decoration:line-through}
@@ -80,7 +84,7 @@
   .checks li{display:flex;gap:10px;align-items:flex-start;font-weight:500}
   .checks li::before{content:"✓";flex:none;width:22px;height:22px;border-radius:50%;background:rgba(34,197,94,.15);color:var(--ok);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;margin-top:1px}
   .trust-row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:18px;max-width:460px}
-  .trust-row div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 6px;text-align:center;font-size:12px;font-weight:600;color:#d6d6dc}
+  .trust-row div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 6px;text-align:center;font-size:12px;font-weight:600;color:var(--muted)}
   .trust-row span{display:block;font-size:20px;margin-bottom:2px}
 
   /* problem */
@@ -91,13 +95,13 @@
 
   /* features */
   .feat-grid{display:grid;gap:14px;margin-top:26px}
-  .feat{box-shadow:0 4px 18px rgba(0,0,0,.35);background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+  .feat{box-shadow:0 4px 18px rgba(20,35,59,.08);background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
   .feat .ico{font-size:30px;margin-bottom:10px}
   .feat p{color:var(--muted);font-size:15px}
 
   /* split */
   .split{display:grid;gap:26px;align-items:center}
-  .split p{color:#d6d6dc;font-size:17px;margin-bottom:12px}
+  .split p{color:var(--muted);font-size:17px;margin-bottom:12px}
 
   /* compare table */
   .cmp{width:100%;border-collapse:separate;border-spacing:0;margin-top:24px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;font-size:15px}
@@ -106,7 +110,7 @@
   .cmp td:first-child,.cmp th:first-child{text-align:left}
   .cmp th{font-family:Montserrat,sans-serif;font-size:17px}
   .cmp .us{background:rgba(229,20,31,.14)}
-  .y{color:var(--ok);font-weight:800;font-size:18px}.n{color:#5c5c66;font-weight:800;font-size:18px}
+  .y{color:var(--ok);font-weight:800;font-size:18px}.n{color:#b8c2cf;font-weight:800;font-size:18px}
 
   /* specs */
   .specs{display:grid;gap:0;margin-top:22px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
@@ -136,8 +140,8 @@
   .order-card h3{margin:22px 0 12px;font-size:20px}
   .order-card h3:first-child{margin-top:0}
   .row{display:grid;gap:12px;margin-bottom:12px}
-  label{display:block;font-size:13px;font-weight:600;color:#d6d6dc;margin-bottom:6px}
-  input,select,textarea{width:100%;background:#0f0f12;border:1px solid var(--line);border-radius:12px;color:var(--text);font:inherit;font-size:16px;padding:14px;outline:none;transition:border-color .15s}
+  label{display:block;font-size:13px;font-weight:600;color:var(--muted);margin-bottom:6px}
+  input,select,textarea{width:100%;background:#fff;border:1px solid var(--line);border-radius:12px;color:var(--text);font:inherit;font-size:16px;padding:14px;outline:none;transition:border-color .15s}
   input:focus,select:focus,textarea:focus{border-color:var(--accent)}
   input.err,select.err{border-color:#ef4444}
   .qty-opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
@@ -151,8 +155,8 @@
   .summary .tot{font-family:Montserrat,sans-serif;font-size:28px;font-weight:800}
   .consent{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:var(--muted);margin:16px 0}
   .consent input{width:20px;height:20px;flex:none;margin-top:2px;accent-color:var(--accent)}
-  .consent a{color:#d6d6dc}
-  .form-err{display:none;background:rgba(239,68,68,.12);border:1px solid #ef4444;color:#fca5a5;border-radius:12px;padding:12px;font-size:14px;margin-bottom:12px}
+  .consent a{color:var(--muted)}
+  .form-err{display:none;background:rgba(239,68,68,.12);border:1px solid #ef4444;color:#b91c1c;border-radius:12px;padding:12px;font-size:14px;margin-bottom:12px}
   .paynext{display:flex;gap:12px;align-items:center;border:1px solid var(--line,#e5e5ea);border-radius:12px;padding:10px 12px;margin:12px 0 10px;background:rgba(0,0,0,.02)}
   .paynext img{width:52px;height:52px;object-fit:cover;border-radius:8px;flex:none}
   .paynext b{display:block;font-size:13.5px;margin-bottom:2px}
@@ -190,12 +194,12 @@
   .pb{border:1px solid #ddd;background:#fff;border-radius:6px;padding:4px 9px;font-weight:800;font-size:12px;letter-spacing:.3px;color:#1a1f36}
   .pb.visa{color:#1a1f71;font-style:italic}.pb.mc{color:#eb001b}.pb.ap{color:#000}.pb.amex{color:#fff;background:#2e77bc;border-color:#2e77bc}
   .accent{text-shadow:0 0 24px rgba(229,20,31,.35)}
-  select option{background:#18181d;color:#f4f4f6}
+  select option{background:#fff;color:#14233b}
   .img-slot[data-img=size]{background:#fff}
 </style>
 </head><body>
 
-<div class="announce">🥊 Buy 1, get 1 FREE &nbsp;·&nbsp; 🚚 Free tracked shipping &nbsp;·&nbsp; ✅ 30-day returns</div>
+<div class="announce">☔ 2 umbrellas, save $19.90 &nbsp;·&nbsp; 🚚 Free tracked shipping &nbsp;·&nbsp; ✅ 30-day returns</div>
 
 <!-- ============ HERO ============ -->
 <header class="hero">
@@ -203,27 +207,28 @@
     <div>
       <div class="img-slot" data-img="hero"></div>
       <div class="swatches" id="gallery">
-        <button class="sw on" data-src="octagon/img/living.jpg"><img src="octagon/img/living.jpg" alt="Octagon cage coffee table in a living room"></button>
-        <button class="sw" data-src="octagon/img/rgb-top.jpg"><img src="octagon/img/rgb-top.jpg" alt="Octagon cage coffee table with RGB lights, top view"></button>
-        <button class="sw" data-src="octagon/img/fan-room.jpg"><img src="octagon/img/fan-room.jpg" alt="Octagon cage coffee table in a fight-fan room"></button>
-        <button class="sw" data-src="octagon/img/gaming-room.jpg"><img src="octagon/img/gaming-room.jpg" alt="Octagon cage coffee table glowing red in a gaming room"></button>
-        <button class="sw" data-src="octagon/img/size.jpg"><img src="octagon/img/size.jpg" alt="Dimensions: 60 cm wide, 40 cm high"></button>
+        <button class="sw on" data-src="rain/img/duo.jpg"><img src="rain/img/t-duo.jpg" alt="Two kids under the dino and castle rain domes"></button>
+        <button class="sw" data-src="rain/img/dino-kid.jpg"><img src="rain/img/t-dino-kid.jpg" alt="Boy jumping in a puddle under the dino rain dome"></button>
+        <button class="sw" data-src="rain/img/castle-kid.jpg"><img src="rain/img/t-castle-kid.jpg" alt="Girl under the pink castle rain dome"></button>
+        <button class="sw" data-src="rain/img/racecar-kid.jpg"><img src="rain/img/t-racecar-kid.jpg" alt="Boy running under the race car rain dome"></button>
+        <button class="sw" data-src="rain/img/dino.jpg"><img src="rain/img/t-dino.jpg" alt="Dino rain dome umbrella"></button>
       </div>
     </div>
     <div>
-      <div class="rating">🥊 Octagon cage · Tempered glass top · RGB lights</div>
-      <h1>Bring the fight<br><span class="accent">into your living room.</span></h1>
-      <p class="lead">An eight-sided coffee table built like a real fight cage: black steel frame, chain-link fence panels, a printed octagon mat inside and a tempered glass top. Switch on the RGB lights and your living room turns into fight night.</p>
+      <div class="rating">☔ Dry from head to boots · 3 fun designs</div>
+      <h1>Rainy days just became<br><span class="accent">their favourite days.</span></h1>
+      <p class="lead">A full-body rain dome for kids: a clear curtain drops all the way to the ground, so rain stays out from head to boots, and a soft inflatable topper turns every walk into an adventure. Pick the Dino, the Castle or the Race Car.</p>
       <div class="price-row">
         <span class="price" data-price></span>
         <span class="compare" data-compare></span>
         <span class="save" data-save></span>
       </div>
+      <div class="designs" id="heroDesigns"><button type="button" class="dz on" data-d="dino"><img src="rain/img/t-dino.jpg" alt="Dino rain dome">🦖 Dino</button><button type="button" class="dz" data-d="castle"><img src="rain/img/t-castle.jpg" alt="Castle rain dome">🏰 Castle</button><button type="button" class="dz" data-d="racecar"><img src="rain/img/t-racecar.jpg" alt="Race Car rain dome">🏎️ Race Car</button></div>
       <ul class="checks">
-        <li>Octagon cage design with chain-link fence panels</li>
-        <li>Tempered glass top: see the mat inside</li>
-        <li>Colour-changing RGB LED lighting</li>
-        <li>60 cm wide · 40 cm high</li>
+        <li>Clear full-length curtain: dry from head to boots</li>
+        <li>Soft inflatable topper: Dino, Castle or Race Car</li>
+        <li>See-through all around, so kids see where they walk</li>
+        <li>Light, easy grip handle sized for little hands</li>
       </ul>
       <button class="btn buy" data-cta="hero">Buy now →</button>
       <div class="trust-row">
@@ -238,16 +243,16 @@
 <!-- ============ PROBLEM ============ -->
 <section class="problem">
   <div class="wrap center">
-    <h2>Your fight nights deserve better</h2>
+    <h2>Rainy school runs, sorted</h2>
     <p class="muted">Sound familiar?</p>
     <div class="pain-grid" style="text-align:left">
-      <div class="pain"><b>🛋️</b>A boring coffee table nobody ever notices</div>
-      <div class="pain"><b>📺</b>A fan room or man cave missing its centrepiece</div>
-      <div class="pain"><b>🎮</b>A gaming setup that needs a real statement piece</div>
-      <div class="pain"><b>🎁</b>Looking for a gift a fight fan will never forget</div>
+      <div class="pain"><b>💦</b>A normal umbrella and they still arrive soaked from the knees down</div>
+      <div class="pain"><b>😩</b>Kids who refuse to go out when it rains</div>
+      <div class="pain"><b>🎒</b>Wet backpacks, wet books, wet shoes</div>
+      <div class="pain"><b>🎁</b>Looking for a gift they'll actually use (and love)</div>
     </div>
     <div class="cta-block">
-      <button class="btn buy" data-cta="problem">Get the octagon table →</button>
+      <button class="btn buy" data-cta="problem">Keep them dry →</button>
     </div>
   </div>
 </section>
@@ -255,15 +260,15 @@
 <!-- ============ FEATURES ============ -->
 <section>
   <div class="wrap center">
-    <h2>A real cage. <span class="accent">A real table.</span></h2>
-    <p class="muted">Furniture, decoration and conversation starter in one.</p>
+    <h2>Not just an umbrella. <span class="accent">A rain adventure.</span></h2>
+    <p class="muted">Protection, fun and a big smile in one.</p>
     <div class="feat-grid" style="text-align:left">
-      <div class="feat"><div class="ico">🛡️</div><h3>Black steel frame</h3><p>Eight-sided frame with matte black finish, built like a real fight cage.</p></div>
-      <div class="feat"><div class="ico">🔗</div><h3>Chain-link fence</h3><p>Black chain-link panels on every side for the authentic cage look.</p></div>
-      <div class="feat"><div class="ico">🪟</div><h3>Tempered glass top</h3><p>A clear, sturdy octagonal glass top for drinks, controllers and remotes.</p></div>
-      <div class="feat"><div class="ico">🌈</div><h3>RGB LED lighting</h3><p>Colour-changing lights around the top and the mat for that fight-night glow.</p></div>
-      <div class="feat"><div class="ico">🥊</div><h3>Printed octagon mat</h3><p>A detailed fight-mat print inside the cage, visible through the glass.</p></div>
-      <div class="feat"><div class="ico">🏠</div><h3>Fits any room</h3><p>Living room, fan room, gaming room or office: it's always the star.</p></div>
+      <div class="feat"><div class="ico">☔</div><h3>Full-body cover</h3><p>The clear curtain reaches the ground and keeps rain off clothes, backpack and legs.</p></div>
+      <div class="feat"><div class="ico">👀</div><h3>See-through all around</h3><p>Transparent on every side, so kids can see the path, the puddles and you.</p></div>
+      <div class="feat"><div class="ico">🎈</div><h3>Soft inflatable topper</h3><p>A friendly Dino, a princess Castle or a Race Car sits on top of the dome.</p></div>
+      <div class="feat"><div class="ico">✋</div><h3>Kid-sized handle</h3><p>A light frame and an easy-grip handle sized for little hands.</p></div>
+      <div class="feat"><div class="ico">🟢</div><h3>Coloured hem</h3><p>A bright coloured band at the bottom makes kids easy to spot on grey days.</p></div>
+      <div class="feat"><div class="ico">🎁</div><h3>The gift they'll use</h3><p>Birthdays, holidays or the first day of school: a gift that comes out every rainy day.</p></div>
     </div>
   </div>
 </section>
@@ -272,18 +277,18 @@
 <section style="background:var(--bg2)">
   <div class="wrap">
     <div class="split">
-      <div class="img-slot" data-img="gaming" style="aspect-ratio:1/1"></div>
+      <div class="img-slot" data-img="dino" style="aspect-ratio:1/1"></div>
       <div>
-        <h2>Lights on. <span class="accent">Fight on.</span></h2>
-        <p>Switch on the RGB LEDs and the cage glows red, blue or any colour you like. Perfect for gaming nights, watch parties and every big fight.</p>
-        <p>By day it's a clean, modern coffee table. By night it's the centrepiece everyone talks about.</p>
+        <h2>Puddles? <span class="accent">Bring them on.</span></h2>
+        <p>Jump, splash and stomp: the dome keeps them covered while they play. No more soaked trousers or wet socks after the walk to school.</p>
+        <p>The transparent curtain lets them see everything around them, so they can walk safely next to you.</p>
       </div>
     </div>
     <div class="split rev" style="margin-top:36px">
-      <div class="img-slot" data-img="fan" style="aspect-ratio:1/1"></div>
+      <div class="img-slot" data-img="duo" style="aspect-ratio:1/1"></div>
       <div>
-        <h2>The centrepiece of <span class="accent">your fan room</span></h2>
-        <p>Surrounded by posters, belts and gloves, the octagon table completes the setup. Put your drinks, snacks and controllers on top and enjoy the fight.</p>
+        <h2>One for each <span class="accent">little adventurer</span></h2>
+        <p>Brothers, sisters, cousins or best friends: pick a different design for each one with the 2-umbrella offer and save $19.90.</p>
       </div>
     </div>
     <div class="cta-block">
@@ -295,14 +300,14 @@
 <!-- ============ COMPARE ============ -->
 <section>
   <div class="wrap">
-    <h2 class="center">Why it beats the rest</h2>
+    <h2 class="center">Why it beats a normal umbrella</h2>
     <table class="cmp">
-      <tr><th></th><th class="us">Octagon cage table</th><th>Normal coffee table</th></tr>
-      <tr><td>Real cage design</td><td class="us y">✓</td><td class="n">✕</td></tr>
-      <tr><td>RGB LED lighting</td><td class="us y">✓</td><td class="n">✕</td></tr>
-      <tr><td>Tempered glass top</td><td class="us y">✓</td><td class="n">✕</td></tr>
-      <tr><td>Conversation starter</td><td class="us y">✓</td><td class="n">✕</td></tr>
-      <tr><td>Wow-effect gift for fight fans</td><td class="us y">✓</td><td class="n">✕</td></tr>
+      <tr><th></th><th class="us">Rain dome</th><th>Normal kids umbrella</th></tr>
+      <tr><td>Keeps legs and backpack dry</td><td class="us y">✓</td><td class="n">✕</td></tr>
+      <tr><td>Clear view all around</td><td class="us y">✓</td><td class="n">✕</td></tr>
+      <tr><td>Fun inflatable topper</td><td class="us y">✓</td><td class="n">✕</td></tr>
+      <tr><td>Kids actually want to use it</td><td class="us y">✓</td><td class="n">✕</td></tr>
+      <tr><td>Wow-effect gift</td><td class="us y">✓</td><td class="n">✕</td></tr>
     </table>
     <div class="cta-block">
       <button class="btn buy" data-cta="compare">Buy now →</button>
@@ -315,7 +320,7 @@
   <div class="wrap">
     <h2 class="center">Specifications</h2>
     <div class="split" style="margin-top:22px">
-      <div class="img-slot" data-img="size" style="aspect-ratio:1/1"></div>
+      <div class="img-slot" data-img="product" style="aspect-ratio:1/1"></div>
       <div class="specs" id="specs" style="margin-top:0"></div>
     </div>
   </div>
@@ -327,8 +332,8 @@
     <h2 class="center">Order with <span class="accent">confidence</span></h2>
     <div class="guar-grid">
       <div class="guar"><div class="ico">✅</div><div><h3>30-day returns</h3><p>Return it within 30 days of delivery, unused and in its original packaging, for a full refund.</p></div></div>
-      <div class="guar"><div class="ico">🛡️</div><div><h3>2-year warranty</h3><p>Covered by the 2-year legal guarantee of conformity under EU consumer law.</p></div></div>
-      <div class="guar"><div class="ico">🎁</div><div><h3>The perfect gift</h3><p>With the 1+1 offer: one for you and one for the biggest fight fan you know.</p></div></div>
+      <div class="guar"><div class="ico">🛡️</div><div><h3>Quality checked</h3><p>Every umbrella is checked before shipping. If it arrives damaged, we replace it.</p></div></div>
+      <div class="guar"><div class="ico">🎁</div><div><h3>Perfect gift</h3><p>Choose a different design for each child with the 2-umbrella offer.</p></div></div>
       <div class="guar"><div class="ico">🚚</div><div><h3>Free tracked shipping</h3><p>Tracking number by email as soon as it ships. Delivery in <span data-delivery></span> business days.</p></div></div>
       <div class="guar"><div class="ico">🔒</div><div><h3>Secure payment</h3><p>Encrypted checkout. We never store your card details.</p></div></div>
       <div class="guar"><div class="ico">💬</div><div><h3>Customer support</h3><p>Questions about your order? Our team answers within 24 business hours.</p></div></div>
@@ -344,12 +349,13 @@
   <div class="wrap" style="max-width:760px">
     <h2 class="center">FAQ</h2>
     <div class="faq">
-      <details><summary>How big is the table?</summary><p>It's about 60 cm (24 in) wide and 40 cm (16 in) high.</p></details>
-      <details><summary>Is the top real glass?</summary><p>Yes, the top is an octagonal tempered glass panel that sits on the steel frame.</p></details>
-      <details><summary>Are the RGB lights included?</summary><p>Yes, the colour-changing LED lighting is included.</p></details>
-      <details><summary>Does it need assembly?</summary><p>Only a simple assembly is needed. Instructions are included in the box.</p></details>
+      <details><summary>What age is it for?</summary><p>It's designed for children of about 3 to 8 years old. Always supervise young children near roads.</p></details>
+      <details><summary>Does it really keep them dry?</summary><p>Yes: the clear curtain hangs down close to the ground, so the rain stays off their clothes, backpack and legs.</p></details>
+      <details><summary>Can they see through it?</summary><p>Yes, the curtain is fully transparent all around.</p></details>
+      <details><summary>Does the topper need to be inflated?</summary><p>Yes, the soft topper inflates in a minute by mouth or with a small pump, and can be deflated to store it.</p></details>
+      <details><summary>Can I choose a different design for each umbrella?</summary><p>Yes. With the 2-umbrella offer you choose the design of each umbrella in the order form.</p></details>
       <details><summary>How long does delivery take?</summary><p>Your order ships with tracking and arrives in <span data-delivery></span> business days. You'll get the tracking number by email.</p></details>
-      <details><summary>What's your return policy?</summary><p>You have 30 days from delivery to return it unused and in its original packaging for a full refund. Defects are covered by the 2-year legal warranty.</p></details>
+      <details><summary>What's your return policy?</summary><p>You have 30 days from delivery to return it unused and in its original packaging for a full refund.</p></details>
     </div>
   </div>
 </section>
@@ -363,6 +369,11 @@
     <form class="order-card" id="orderForm" novalidate>
       <h3>1. Choose your offer</h3>
       <div class="qty-opts" id="qtyOpts"></div>
+
+      <div class="row two" id="designRow">
+        <div><label for="design1">Design *</label><select id="design1" name="design1" required><option value="Dino">🦖 Dino</option><option value="Castle">🏰 Castle</option><option value="Race Car">🏎️ Race Car</option></select></div>
+        <div id="design2Box" style="display:none"><label for="design2">Design of the 2nd umbrella *</label><select id="design2" name="design2"><option value="Dino">🦖 Dino</option><option value="Castle">🏰 Castle</option><option value="Race Car">🏎️ Race Car</option></select></div>
+      </div>
 
       <h3>2. Contact</h3>
       <div class="row two">
@@ -401,7 +412,7 @@
 
 
       <div class="form-err" id="formErr">Please fill in all required fields.</div>
-      <div class="paynext"><img src="octagon/img/living.jpg" alt=""><div><b>Next step: secure payment</b><span id="payNextTxt"></span></div></div>
+      <div class="paynext"><img src="rain/img/dino.jpg" alt=""><div><b>Next step: secure payment</b><span id="payNextTxt"></span></div></div>
       <button type="submit" class="btn" id="submitBtn">Continue to secure payment →</button>
       <div class="secure"><span>🔒 SSL encrypted</span><span>💳 Card payment</span><span>✅ 30-day returns</span></div>
     </form>
@@ -411,7 +422,7 @@
 <footer>
   <div class="wrap">
     <p style="margin-bottom:10px">
-      <a href="/octagon/track/?from=/" style="font-weight:700;color:var(--accent)">Track your order</a>
+      <a href="/track/?from=/" style="font-weight:700;color:var(--accent)">Track your order</a>
       <a href="#" data-link="shipping">Shipping</a>
       <a href="#" data-link="refund">Refund policy</a>
       <a href="#" data-link="privacy">Privacy</a>
@@ -437,26 +448,26 @@ const CONFIG = {
 
   // Offerte. Ogni opzione ha il SUO link di pagamento Lumino.
   OPTIONS: [
-    { qty: 1, label: "1 Octagon Table", price: 44.90, compare: 44.90, lumino: "https://app.lumino.io/buy/e1dfbdfc-2e2e-4774-b911-529254c57b64" },
-    { qty: 2, label: "Buy 1, get 1 FREE", price: 79.90, compare: 89.80, lumino: "https://app.lumino.io/buy/98b6c2a6-8faf-4e39-a6d9-f35e3be546b7", badge: "Best value" }
+    { qty: 1, label: "1 Rain Dome Umbrella", price: 39.90, compare: 79.90, lumino: "https://app.lumino.io/buy/739a3653-3472-478f-a192-40cdabd4779a" },
+    { qty: 2, label: "2 Umbrellas (save $19.90)", price: 59.90, compare: 159.80, lumino: "https://app.lumino.io/buy/04cab7e6-7de1-424c-912e-521a5ee62105", badge: "Best value" }
   ],
   SHIPPING_COST: 0,
 
-  COUNTRIES: ["Italy","Albania","Andorra","Austria","Belgium","Bosnia and Herzegovina","Bulgaria","Croatia","Cyprus","Czech Republic","Denmark","Estonia","Finland","France","Germany","Greece","Hungary","Iceland","Ireland","Kosovo","Latvia","Liechtenstein","Lithuania","Luxembourg","Malta","Moldova","Monaco","Montenegro","Netherlands","North Macedonia","Norway","Poland","Portugal","Romania","San Marino","Serbia","Slovakia","Slovenia","Spain","Sweden","Switzerland","Ukraine","United Kingdom","Vatican City"],
+  COUNTRIES: ["United States","Canada","United Kingdom","Australia","Ireland","Austria","Belgium","Bulgaria","Croatia","Cyprus","Czech Republic","Denmark","Estonia","Finland","France","Germany","Greece","Hungary","Italy","Latvia","Lithuania","Luxembourg","Malta","Netherlands","Norway","Poland","Portugal","Romania","Slovakia","Slovenia","Spain","Sweden","Switzerland","New Zealand"],
 
   // Dove arrivano i dati del form (Zapier Catch Hook o Google Sheets /exec)
   WEBHOOK_URL: "https://formsubmit.co/ajax/702cbb6ef8df861316dc368824789996",
 
-  IMAGES: { hero: "octagon/img/living.jpg", gaming: "octagon/img/gaming-room.jpg", fan: "octagon/img/fan-room.jpg", size: "octagon/img/size.jpg" },
+  IMAGES: { hero: "rain/img/duo.jpg", dino: "rain/img/dino-kid.jpg", duo: "rain/img/castle-kid.jpg", product: "rain/img/racecar.jpg" },
 
-  DELIVERY_DAYS: "5–10",
+  DELIVERY_DAYS: "7–12",
   SPECS: [
-    ["Type", "Octagon cage coffee table"],
-    ["Size", "60 cm (24 in) wide · 40 cm (16 in) high"],
-    ["Frame", "Black steel with chain-link fence panels"],
-    ["Top", "Octagonal tempered glass"],
-    ["Lighting", "RGB colour-changing LEDs"],
-    ["In the 1+1 offer", "2 octagon tables"]
+    ["Type", "Full-body rain dome umbrella for kids"],
+    ["Designs", "Dino · Castle · Race Car"],
+    ["Curtain", "Clear, waterproof, full length"],
+    ["Topper", "Soft inflatable, can be deflated"],
+    ["Recommended age", "About 3 to 8 years"],
+    ["In the 2-umbrella offer", "2 umbrellas, design of your choice"]
   ],
 
   LINKS: { privacy:"#", terms:"#", refund:"#", shipping:"#", contact:"#" }
@@ -479,7 +490,7 @@ $("#yr").textContent = new Date().getFullYear();
 
 $$("[data-img]").forEach(slot => {
   const url = CONFIG.IMAGES[slot.dataset.img];
-  if (url) { slot.classList.add("has-img"); slot.innerHTML = `<img src="${url}" alt="Octagon cage coffee table" loading="${slot.dataset.img === 'hero' ? 'eager' : 'lazy'}">`; }
+  if (url) { slot.classList.add("has-img"); slot.innerHTML = `<img src="${url}" alt="Kids rain dome umbrella" loading="eager">`; }
 });
 
 $$("#gallery .sw").forEach(b => b.addEventListener("click", () => {
@@ -487,7 +498,10 @@ $$("#gallery .sw").forEach(b => b.addEventListener("click", () => {
   $(".hero .img-slot img").src = b.dataset.src;
 }));
 $("#specs").innerHTML = CONFIG.SPECS.map(([k, v]) => `<div><span>${k}</span><span>${v}</span></div>`).join("");
-$("#country").innerHTML = CONFIG.COUNTRIES.map((c, i) => `<option ${i === 0 ? "selected" : ""}>${c}</option>`).join("");
+const REG = { "United States":"US","Canada":"CA","United Kingdom":"GB","Australia":"AU","Ireland":"IE","Austria":"AT","Belgium":"BE","Bulgaria":"BG","Croatia":"HR","Cyprus":"CY","Czech Republic":"CZ","Denmark":"DK","Estonia":"EE","Finland":"FI","France":"FR","Germany":"DE","Greece":"GR","Hungary":"HU","Italy":"IT","Latvia":"LV","Lithuania":"LT","Luxembourg":"LU","Malta":"MT","Netherlands":"NL","Norway":"NO","Poland":"PL","Portugal":"PT","Romania":"RO","Slovakia":"SK","Slovenia":"SI","Spain":"ES","Sweden":"SE","Switzerland":"CH","New Zealand":"NZ" };
+let DEF_C = CONFIG.COUNTRIES[0];
+try { const r = new Intl.Locale(navigator.language || "en-US").maximize().region; const hit = CONFIG.COUNTRIES.find(c => REG[c] === r); if (hit) DEF_C = hit; } catch(_) {}
+$("#country").innerHTML = CONFIG.COUNTRIES.map(c => `<option ${c === DEF_C ? "selected" : ""}>${c}</option>`).join("");
 $("#qtyOpts").innerHTML = CONFIG.OPTIONS.map((o, i) => `
   <label><input type="radio" name="qty" value="${i}" ${i === 0 ? "checked" : ""}>
     <b>${o.label}</b><small>${money(o.price)}${o.badge ? " · " + o.badge : ""}</small></label>`).join("");
@@ -502,10 +516,20 @@ function updateSummary(){
   return o;
 }
 $("#qtyOpts").addEventListener("change", updateSummary);
+const IMG_BY_D = { Dino: "rain/img/dino.jpg", Castle: "rain/img/castle.jpg", "Race Car": "rain/img/racecar.jpg" };
+function showDesign2(){ const two = CONFIG.OPTIONS[+document.querySelector("input[name=qty]:checked").value].qty > 1; $("#design2Box").style.display = two ? "" : "none"; $("#design2").required = two; }
+$("#qtyOpts").addEventListener("change", showDesign2); showDesign2();
+$$("#heroDesigns .dz").forEach(b => b.addEventListener("click", () => {
+  $$("#heroDesigns .dz").forEach(x => x.classList.remove("on")); b.classList.add("on");
+  const name = { dino: "Dino", castle: "Castle", racecar: "Race Car" }[b.dataset.d];
+  $("#design1").value = name; $(".hero .img-slot img").src = IMG_BY_D[name];
+  try { $(".paynext img").src = IMG_BY_D[name]; } catch(_) {}
+}));
+$("#design1").addEventListener("change", e => { try { $(".paynext img").src = IMG_BY_D[e.target.value]; } catch(_) {} });
 updateSummary();
 
 // tracking
-ttq_("ViewContent", { content_name: "Octagon Cage Coffee Table", value: base.price, currency: "USD" });
+ttq_("ViewContent", { content_name: "Kids Rain Dome Umbrella", content_id: "rain-dome", content_type: "product", value: base.price, currency: "USD" });
 
 // all Buy Now buttons → scroll to form
 $$(".buy").forEach(b => b.addEventListener("click", () => {
@@ -550,7 +574,8 @@ $("#orderForm").addEventListener("submit", async e => {
     order_id: "ORD-" + Date.now().toString(36).toUpperCase(),
     page: location.pathname,
     date: new Date().toISOString(),
-    product: "Octagon Cage Coffee Table",
+    product: "Kids Rain Dome Umbrella",
+    color: data.design1 + (opt.qty > 1 ? " + " + (data.design2 || data.design1) : ""),
     offer: opt.label, quantity: opt.qty, total: opt.price + CONFIG.SHIPPING_COST,
     first_name: data.firstName, last_name: data.lastName, email: data.email, phone: data.phone,
     address: data.address, address2: data.address2, zip: data.zip, city: data.city,

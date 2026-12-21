@@ -27,7 +27,7 @@
     <h1>Thank you for your order!</h1>
     <p>Your payment was received. We're preparing your order and you'll receive the tracking number by email as soon as it ships.</p>
     <p id="ord"></p>
-    <p><a href="/octagon/track/?from=/" style="display:inline-block;margin:6px 0 10px;padding:12px 20px;border-radius:12px;background:#e5141f;color:#fff;font-weight:700;text-decoration:none">Track your order →</a></p>
+    <p><a href="/track/?from=/" style="display:inline-block;margin:6px 0 10px;padding:12px 20px;border-radius:12px;background:#1e88e5;color:#fff;font-weight:700;text-decoration:none">Track your order →</a></p>
     <p>Questions? Just reply to the confirmation email and our team will help you within 24 business hours.</p>
   </div>
 <script>
@@ -37,7 +37,7 @@
   try {
     const key = "purchase_tracked_" + (o ? o.order_id : "x");
     if (window.ttq && !localStorage.getItem(key)) {
-      window.ttq.track("CompletePayment", { value: o ? o.total : 44.90, currency: "USD", content_name: o ? o.product : "Octagon Cage Coffee Table" });
+      window.ttq.track("CompletePayment", { value: o ? o.total : 39.90, currency: "USD", content_name: o ? o.product : "Kids Rain Dome Umbrella" });
       localStorage.setItem(key, "1");
     }
   } catch(_) {}
