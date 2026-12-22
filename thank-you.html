@@ -37,7 +37,7 @@
   try {
     const key = "purchase_tracked_" + (o ? o.order_id : "x");
     if (window.ttq && !localStorage.getItem(key)) {
-      window.ttq.track("CompletePayment", { value: o ? o.total : 39.90, currency: "USD", content_name: o ? o.product : "Kids Rain Dome Umbrella" });
+      window.ttq.track("CompletePayment", { value: o ? o.total : 39.90, currency: "USD", content_name: o ? o.product : "Cozy Kitty Pyjamas" });
       localStorage.setItem(key, "1");
     }
   } catch(_) {}
