@@ -293,7 +293,7 @@ h1,h2{font-family:Georgia,serif;letter-spacing:-.035em}
     <div class="faq">
 
 <details><summary>What comes in one set?</summary><p>One long-sleeved hooded top and one pair of matching trousers. The two-set offer includes two tops and two pairs of trousers.</p></details>
-<details><summary>Can I mix adult and child sizes?</summary><p>Yes. Choose two sets and enter a size for each. Include the sizing system for each person.</p></details>
+<details><summary>Can I mix adult and child sizes?</summary><p>Yes. Choose two sets and choose Adult or Child and a size from S to XL for each set.</p></details>
 <details><summary>How should I wash my set?</summary><p>Check the care label before washing. Avoid ironing directly over the printed details.</p></details>
       <details><summary>How long does delivery take?</summary><p>Your order ships with tracking and arrives in <span data-delivery></span> business days. You'll get the tracking number by email.</p></details>
       <details><summary>What's your return policy?</summary><p>You have 30 days from delivery to return it unused and in its original packaging for a full refund.</p></details>
@@ -313,8 +313,8 @@ h1,h2{font-family:Georgia,serif;letter-spacing:-.035em}
 
       <div class="row two" id="designRow">
 
-<div><label for="design1">Size for set 1 *</label><input id="design1" name="design1" required maxlength="45" placeholder="Adult or child + size and unit"></div>
-<div id="design2Box" hidden><label for="design2">Size for set 2 *</label><input id="design2" name="design2" maxlength="45" placeholder="Adult or child + size and unit"></div>
+<div><label for="design1">Size for set 1 *</label><select id="design1" name="design1" required><option value="">Select size</option><optgroup label="Adult"><option value="Adult S">Adult S</option><option value="Adult M">Adult M</option><option value="Adult L">Adult L</option><option value="Adult XL">Adult XL</option></optgroup><optgroup label="Child"><option value="Child S">Child S</option><option value="Child M">Child M</option><option value="Child L">Child L</option><option value="Child XL">Child XL</option></optgroup></select></div>
+<div id="design2Box" hidden><label for="design2">Size for set 2 *</label><select id="design2" name="design2" disabled><option value="">Select size</option><optgroup label="Adult"><option value="Adult S">Adult S</option><option value="Adult M">Adult M</option><option value="Adult L">Adult L</option><option value="Adult XL">Adult XL</option></optgroup><optgroup label="Child"><option value="Child S">Child S</option><option value="Child M">Child M</option><option value="Child L">Child L</option><option value="Child XL">Child XL</option></optgroup></select></div>
       </div>
 
       <h3>2. Contact</h3>
