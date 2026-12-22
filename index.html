@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#1e88e5">
-<title>Kids Rain Dome Umbrella</title>
-<meta name="description" content="Full-body rain dome umbrella for kids with a fun inflatable topper: Dino, Castle or Race Car. Keeps them dry from head to boots. Free tracked shipping, 30-day returns.">
+<meta name="theme-color" content="#b4135b">
+<title>Cozy Kitty Pyjamas</title>
+<meta name="description" content="Cozy Kitty pink glow-in-the-dark pyjamas. A cat-ear hood, button-up top and matching trousers for children and adults.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -21,8 +21,8 @@
 
 <style>
   :root{
-    --bg:#ffffff; --bg2:#eef6ff; --card:#ffffff; --line:#d7e6f7;
-    --text:#14233b; --muted:#5a6b82; --accent:#1e88e5; --accent2:#ff8a1f;
+    --bg:#ffffff; --bg2:#fff3f8; --card:#ffffff; --line:#efd6e4;
+    --text:#38132c; --muted:#705269; --accent:#b4135b; --accent2:#8a205e;
     --ok:#22c55e; --radius:16px;
   }
   *{box-sizing:border-box;margin:0;padding:0}
@@ -194,42 +194,48 @@
   .pb{border:1px solid #ddd;background:#fff;border-radius:6px;padding:4px 9px;font-weight:800;font-size:12px;letter-spacing:.3px;color:#1a1f36}
   .pb.visa{color:#1a1f71;font-style:italic}.pb.mc{color:#eb001b}.pb.ap{color:#000}.pb.amex{color:#fff;background:#2e77bc;border-color:#2e77bc}
   .accent{text-shadow:0 0 24px rgba(229,20,31,.35)}
-  select option{background:#fff;color:#14233b}
+  select option{background:#fff;color:#38132c}
   .img-slot[data-img=size]{background:#fff}
-</style>
-</head><body>
 
-<div class="announce">☔ 2 umbrellas, save $19.90 &nbsp;·&nbsp; 🚚 Free tracked shipping &nbsp;·&nbsp; ✅ 30-day returns</div>
-
-<!-- ============ HERO ============ -->
+h1,h2{font-family:Georgia,serif;letter-spacing:-.035em}
+.hero{background:linear-gradient(150deg,#fff1f7,white)}
+.hero .img-slot,.split .img-slot{aspect-ratio:622/604!important}
+#gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+#gallery .sw{color:var(--text);font-size:12px;font-weight:600;min-width:0}
+#gallery .sw.on{border-color:var(--accent)}
+#gallery img{width:100%;aspect-ratio:1;object-fit:cover}
+.sticky{background:#fff5fa}
+.night{background:#281329;color:#fff}
+.night p{color:#f9d5ea}
+.night small{color:#ffcbe1;letter-spacing:2px}
+.hero-grid>*,.split>*{min-width:0}
+</style></head><body>
+<div class="announce">Free tracked shipping &nbsp; · &nbsp; Save $19.90 on two sets</div>
 <header class="hero">
   <div class="wrap hero-grid">
     <div>
       <div class="img-slot" data-img="hero"></div>
       <div class="swatches" id="gallery">
-        <button class="sw on" data-src="rain/img/duo.jpg"><img src="rain/img/t-duo.jpg" alt="Two kids under the dino and castle rain domes"></button>
-        <button class="sw" data-src="rain/img/dino-kid.jpg"><img src="rain/img/t-dino-kid.jpg" alt="Boy jumping in a puddle under the dino rain dome"></button>
-        <button class="sw" data-src="rain/img/castle-kid.jpg"><img src="rain/img/t-castle-kid.jpg" alt="Girl under the pink castle rain dome"></button>
-        <button class="sw" data-src="rain/img/racecar-kid.jpg"><img src="rain/img/t-racecar-kid.jpg" alt="Boy running under the race car rain dome"></button>
-        <button class="sw" data-src="rain/img/dino.jpg"><img src="rain/img/t-dino.jpg" alt="Dino rain dome umbrella"></button>
+<button class="sw on" aria-pressed="true" data-src="kitty/day.webp"><img src="kitty/day.webp" alt="">Day</button>
+<button class="sw" aria-pressed="false" data-src="kitty/night.webp"><img src="kitty/night.webp" alt="">Night</button>
+<button class="sw" aria-pressed="false" data-src="kitty/family.webp"><img src="kitty/family.webp" alt="">Matching</button>
+<button class="sw" aria-pressed="false" data-src="kitty/glow.webp"><img src="kitty/glow.webp" alt="">Lights out</button>
       </div>
     </div>
     <div>
-      <div class="rating">☔ Dry from head to boots · 3 fun designs</div>
-      <h1>Rainy days just became<br><span class="accent">their favourite days.</span></h1>
-      <p class="lead">A full-body rain dome for kids: a clear curtain drops all the way to the ground, so rain stays out from head to boots, and a soft inflatable topper turns every walk into an adventure. Pick the Dino, the Castle or the Race Car.</p>
+
+<div class="rating">✦ &nbsp; COZY KITTY &nbsp; / &nbsp; SLEEPWEAR</div>
+<h1>Pink by day.<br><span class="accent">Glow by night.</span></h1>
+<p class="lead">A satin-soft pink pyjama set with a bow on the hood and a little castle that glows when the lights go out.</p>
       <div class="price-row">
         <span class="price" data-price></span>
         <span class="compare" data-compare></span>
         <span class="save" data-save></span>
       </div>
-      <div class="designs" id="heroDesigns"><button type="button" class="dz on" data-d="dino"><img src="rain/img/t-dino.jpg" alt="Dino rain dome">🦖 Dino</button><button type="button" class="dz" data-d="castle"><img src="rain/img/t-castle.jpg" alt="Castle rain dome">🏰 Castle</button><button type="button" class="dz" data-d="racecar"><img src="rain/img/t-racecar.jpg" alt="Race Car rain dome">🏎️ Race Car</button></div>
-      <ul class="checks">
-        <li>Clear full-length curtain: dry from head to boots</li>
-        <li>Soft inflatable topper: Dino, Castle or Race Car</li>
-        <li>See-through all around, so kids see where they walk</li>
-        <li>Light, easy grip handle sized for little hands</li>
-      </ul>
+
+<ul class="checks"><li>Button-up top with cat ears and a bow</li>
+<li>Matching full-length trousers with a stretchy waist</li>
+<li>Choose a separate size for each set</li></ul>
       <button class="btn buy" data-cta="hero">Buy now →</button>
       <div class="trust-row">
         <div><span>🚚</span>Free shipping</div>
@@ -240,81 +246,16 @@
   </div>
 </header>
 
-<!-- ============ PROBLEM ============ -->
-<section class="problem">
-  <div class="wrap center">
-    <h2>Rainy school runs, sorted</h2>
-    <p class="muted">Sound familiar?</p>
-    <div class="pain-grid" style="text-align:left">
-      <div class="pain"><b>💦</b>A normal umbrella and they still arrive soaked from the knees down</div>
-      <div class="pain"><b>😩</b>Kids who refuse to go out when it rains</div>
-      <div class="pain"><b>🎒</b>Wet backpacks, wet books, wet shoes</div>
-      <div class="pain"><b>🎁</b>Looking for a gift they'll actually use (and love)</div>
-    </div>
-    <div class="cta-block">
-      <button class="btn buy" data-cta="problem">Keep them dry →</button>
-    </div>
-  </div>
-</section>
-
-<!-- ============ FEATURES ============ -->
-<section>
-  <div class="wrap center">
-    <h2>Not just an umbrella. <span class="accent">A rain adventure.</span></h2>
-    <p class="muted">Protection, fun and a big smile in one.</p>
-    <div class="feat-grid" style="text-align:left">
-      <div class="feat"><div class="ico">☔</div><h3>Full-body cover</h3><p>The clear curtain reaches the ground and keeps rain off clothes, backpack and legs.</p></div>
-      <div class="feat"><div class="ico">👀</div><h3>See-through all around</h3><p>Transparent on every side, so kids can see the path, the puddles and you.</p></div>
-      <div class="feat"><div class="ico">🎈</div><h3>Soft inflatable topper</h3><p>A friendly Dino, a princess Castle or a Race Car sits on top of the dome.</p></div>
-      <div class="feat"><div class="ico">✋</div><h3>Kid-sized handle</h3><p>A light frame and an easy-grip handle sized for little hands.</p></div>
-      <div class="feat"><div class="ico">🟢</div><h3>Coloured hem</h3><p>A bright coloured band at the bottom makes kids easy to spot on grey days.</p></div>
-      <div class="feat"><div class="ico">🎁</div><h3>The gift they'll use</h3><p>Birthdays, holidays or the first day of school: a gift that comes out every rainy day.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ GALLERY ============ -->
-<section style="background:var(--bg2)">
-  <div class="wrap">
-    <div class="split">
-      <div class="img-slot" data-img="dino" style="aspect-ratio:1/1"></div>
-      <div>
-        <h2>Puddles? <span class="accent">Bring them on.</span></h2>
-        <p>Jump, splash and stomp: the dome keeps them covered while they play. No more soaked trousers or wet socks after the walk to school.</p>
-        <p>The transparent curtain lets them see everything around them, so they can walk safely next to you.</p>
-      </div>
-    </div>
-    <div class="split rev" style="margin-top:36px">
-      <div class="img-slot" data-img="duo" style="aspect-ratio:1/1"></div>
-      <div>
-        <h2>One for each <span class="accent">little adventurer</span></h2>
-        <p>Brothers, sisters, cousins or best friends: pick a different design for each one with the 2-umbrella offer and save $19.90.</p>
-      </div>
-    </div>
-    <div class="cta-block">
-      <button class="btn buy" data-cta="gallery">Get yours →</button>
-    </div>
-  </div>
-</section>
-
-<!-- ============ COMPARE ============ -->
-<section>
-  <div class="wrap">
-    <h2 class="center">Why it beats a normal umbrella</h2>
-    <table class="cmp">
-      <tr><th></th><th class="us">Rain dome</th><th>Normal kids umbrella</th></tr>
-      <tr><td>Keeps legs and backpack dry</td><td class="us y">✓</td><td class="n">✕</td></tr>
-      <tr><td>Clear view all around</td><td class="us y">✓</td><td class="n">✕</td></tr>
-      <tr><td>Fun inflatable topper</td><td class="us y">✓</td><td class="n">✕</td></tr>
-      <tr><td>Kids actually want to use it</td><td class="us y">✓</td><td class="n">✕</td></tr>
-      <tr><td>Wow-effect gift</td><td class="us y">✓</td><td class="n">✕</td></tr>
-    </table>
-    <div class="cta-block">
-      <button class="btn buy" data-cta="compare">Buy now →</button>
-    </div>
-  </div>
-</section>
-
+<section class="night"><div class="wrap split">
+<div><small>AFTER DARK</small><h2>Follow the stars to the castle</h2>
+<p>In daylight, look for tiny hearts, snowflakes and a winding staircase on the pink fabric. In a dark room, the printed details take on a soft glow.</p>
+<p>The night views illustrate the effect. Brightness varies with the light in the room.</p></div>
+<div class="img-slot" data-img="night"></div></div></section>
+<section><div class="wrap split"><div class="img-slot" data-img="family"></div>
+<div><h2>Matching sets for <span class="accent">story time</span></h2>
+<p>Pick a pair for yourself and a smaller one for your little reader. Both sets have the same bow, cat ears and castle print.</p>
+<p>Two sets cost $59.90 instead of $79.80 when bought separately. Choose both sizes below.</p>
+<button class="btn buy" data-cta="duo">Choose two sets · $59.90 →</button></div></div></section>
 <!-- ============ SPECS ============ -->
 <section style="background:var(--bg2)">
   <div class="wrap">
@@ -332,8 +273,9 @@
     <h2 class="center">Order with <span class="accent">confidence</span></h2>
     <div class="guar-grid">
       <div class="guar"><div class="ico">✅</div><div><h3>30-day returns</h3><p>Return it within 30 days of delivery, unused and in its original packaging, for a full refund.</p></div></div>
-      <div class="guar"><div class="ico">🛡️</div><div><h3>Quality checked</h3><p>Every umbrella is checked before shipping. If it arrives damaged, we replace it.</p></div></div>
-      <div class="guar"><div class="ico">🎁</div><div><h3>Perfect gift</h3><p>Choose a different design for each child with the 2-umbrella offer.</p></div></div>
+
+<div class="guar"><div class="ico">🛡️</div><div><h3>EU legal guarantee</h3><p>Eligible purchases are covered by the two-year EU legal guarantee of conformity.</p></div></div>
+<div class="guar"><div class="ico">🎁</div><div><h3>Matching gifts</h3><p>Each set includes a hooded top and matching trousers. Pick two different sizes or the same size twice.</p></div></div>
       <div class="guar"><div class="ico">🚚</div><div><h3>Free tracked shipping</h3><p>Tracking number by email as soon as it ships. Delivery in <span data-delivery></span> business days.</p></div></div>
       <div class="guar"><div class="ico">🔒</div><div><h3>Secure payment</h3><p>Encrypted checkout. We never store your card details.</p></div></div>
       <div class="guar"><div class="ico">💬</div><div><h3>Customer support</h3><p>Questions about your order? Our team answers within 24 business hours.</p></div></div>
@@ -349,11 +291,10 @@
   <div class="wrap" style="max-width:760px">
     <h2 class="center">FAQ</h2>
     <div class="faq">
-      <details><summary>What age is it for?</summary><p>It's designed for children of about 3 to 8 years old. Always supervise young children near roads.</p></details>
-      <details><summary>Does it really keep them dry?</summary><p>Yes: the clear curtain hangs down close to the ground, so the rain stays off their clothes, backpack and legs.</p></details>
-      <details><summary>Can they see through it?</summary><p>Yes, the curtain is fully transparent all around.</p></details>
-      <details><summary>Does the topper need to be inflated?</summary><p>Yes, the soft topper inflates in a minute by mouth or with a small pump, and can be deflated to store it.</p></details>
-      <details><summary>Can I choose a different design for each umbrella?</summary><p>Yes. With the 2-umbrella offer you choose the design of each umbrella in the order form.</p></details>
+
+<details><summary>What comes in one set?</summary><p>One long-sleeved hooded top and one pair of matching trousers. The two-set offer includes two tops and two pairs of trousers.</p></details>
+<details><summary>Can I mix adult and child sizes?</summary><p>Yes. Choose two sets and choose Adult or Child and a size from S to XL for each set.</p></details>
+<details><summary>How should I wash my set?</summary><p>Check the care label before washing. Avoid ironing directly over the printed details.</p></details>
       <details><summary>How long does delivery take?</summary><p>Your order ships with tracking and arrives in <span data-delivery></span> business days. You'll get the tracking number by email.</p></details>
       <details><summary>What's your return policy?</summary><p>You have 30 days from delivery to return it unused and in its original packaging for a full refund.</p></details>
     </div>
@@ -371,8 +312,9 @@
       <div class="qty-opts" id="qtyOpts"></div>
 
       <div class="row two" id="designRow">
-        <div><label for="design1">Design *</label><select id="design1" name="design1" required><option value="Dino">🦖 Dino</option><option value="Castle">🏰 Castle</option><option value="Race Car">🏎️ Race Car</option></select></div>
-        <div id="design2Box" style="display:none"><label for="design2">Design of the 2nd umbrella *</label><select id="design2" name="design2"><option value="Dino">🦖 Dino</option><option value="Castle">🏰 Castle</option><option value="Race Car">🏎️ Race Car</option></select></div>
+
+<div><label for="design1">Size for set 1 *</label><select id="design1" name="design1" required><option value="">Select size</option><optgroup label="Adult"><option value="Adult S">Adult S</option><option value="Adult M">Adult M</option><option value="Adult L">Adult L</option><option value="Adult XL">Adult XL</option></optgroup><optgroup label="Child"><option value="Child S">Child S</option><option value="Child M">Child M</option><option value="Child L">Child L</option><option value="Child XL">Child XL</option></optgroup></select></div>
+<div id="design2Box" hidden><label for="design2">Size for set 2 *</label><select id="design2" name="design2" disabled><option value="">Select size</option><optgroup label="Adult"><option value="Adult S">Adult S</option><option value="Adult M">Adult M</option><option value="Adult L">Adult L</option><option value="Adult XL">Adult XL</option></optgroup><optgroup label="Child"><option value="Child S">Child S</option><option value="Child M">Child M</option><option value="Child L">Child L</option><option value="Child XL">Child XL</option></optgroup></select></div>
       </div>
 
       <h3>2. Contact</h3>
@@ -412,7 +354,7 @@
 
 
       <div class="form-err" id="formErr">Please fill in all required fields.</div>
-      <div class="paynext"><img src="rain/img/dino.jpg" alt=""><div><b>Next step: secure payment</b><span id="payNextTxt"></span></div></div>
+      <div class="paynext"><img src="kitty/day.webp" alt=""><div><b>Next step: secure payment</b><span id="payNextTxt"></span></div></div>
       <button type="submit" class="btn" id="submitBtn">Continue to secure payment →</button>
       <div class="secure"><span>🔒 SSL encrypted</span><span>💳 Card payment</span><span>✅ 30-day returns</span></div>
     </form>
@@ -443,13 +385,13 @@
    CONFIGURAZIONE: modifica solo questa parte
    ================================================================== */
 const CONFIG = {
-  STORE_NAME: "Your Store",
+  STORE_NAME: "Cozy Kitty",
   CURRENCY: "$",
 
   // Offerte. Ogni opzione ha il SUO link di pagamento Lumino.
   OPTIONS: [
-    { qty: 1, label: "1 Rain Dome Umbrella", price: 39.90, compare: 79.90, lumino: "https://app.lumino.io/buy/739a3653-3472-478f-a192-40cdabd4779a" },
-    { qty: 2, label: "2 Umbrellas (save $19.90)", price: 59.90, compare: 159.80, lumino: "https://app.lumino.io/buy/04cab7e6-7de1-424c-912e-521a5ee62105", badge: "Best value" }
+    { qty: 1, label: "1 pyjama set", price: 39.90, compare: 39.90, lumino: "https://app.lumino.io/buy/739a3653-3472-478f-a192-40cdabd4779a" },
+    { qty: 2, label: "2 pyjama sets (save $19.90)", price: 59.90, compare: 79.80, lumino: "https://app.lumino.io/buy/04cab7e6-7de1-424c-912e-521a5ee62105", badge: "Best value" }
   ],
   SHIPPING_COST: 0,
 
@@ -458,16 +400,12 @@ const CONFIG = {
   // Dove arrivano i dati del form (Zapier Catch Hook o Google Sheets /exec)
   WEBHOOK_URL: "https://formsubmit.co/ajax/702cbb6ef8df861316dc368824789996",
 
-  IMAGES: { hero: "rain/img/duo.jpg", dino: "rain/img/dino-kid.jpg", duo: "rain/img/castle-kid.jpg", product: "rain/img/racecar.jpg" },
 
+IMAGES:{hero:"kitty/day.webp",family:"kitty/family.webp",night:"kitty/glow.webp",product:"kitty/night.webp"},
   DELIVERY_DAYS: "7–12",
   SPECS: [
-    ["Type", "Full-body rain dome umbrella for kids"],
-    ["Designs", "Dino · Castle · Race Car"],
-    ["Curtain", "Clear, waterproof, full length"],
-    ["Topper", "Soft inflatable, can be deflated"],
-    ["Recommended age", "About 3 to 8 years"],
-    ["In the 2-umbrella offer", "2 umbrellas, design of your choice"]
+
+["Colour","Pink"],["Top","Long sleeves, buttons and hood"],["Trousers","Full length, elastic waist"],["Print","Glow-in-the-dark details"]
   ],
 
   LINKS: { privacy:"#", terms:"#", refund:"#", shipping:"#", contact:"#" }
@@ -490,12 +428,15 @@ $("#yr").textContent = new Date().getFullYear();
 
 $$("[data-img]").forEach(slot => {
   const url = CONFIG.IMAGES[slot.dataset.img];
-  if (url) { slot.classList.add("has-img"); slot.innerHTML = `<img src="${url}" alt="Kids rain dome umbrella" loading="eager">`; }
+  if (url) { slot.classList.add("has-img"); slot.innerHTML = `<img src="${url}" alt="Cozy Kitty pyjamas" loading="eager">`; }
 });
 
 $$("#gallery .sw").forEach(b => b.addEventListener("click", () => {
   $$("#gallery .sw").forEach(x => x.classList.remove("on")); b.classList.add("on");
   $(".hero .img-slot img").src = b.dataset.src;
+
+  $(".hero .img-slot img").alt="Cozy Kitty · "+b.textContent;
+  $$("#gallery .sw").forEach(x=>x.setAttribute("aria-pressed",x===b));
 }));
 $("#specs").innerHTML = CONFIG.SPECS.map(([k, v]) => `<div><span>${k}</span><span>${v}</span></div>`).join("");
 const REG = { "United States":"US","Canada":"CA","United Kingdom":"GB","Australia":"AU","Ireland":"IE","Austria":"AT","Belgium":"BE","Bulgaria":"BG","Croatia":"HR","Cyprus":"CY","Czech Republic":"CZ","Denmark":"DK","Estonia":"EE","Finland":"FI","France":"FR","Germany":"DE","Greece":"GR","Hungary":"HU","Italy":"IT","Latvia":"LV","Lithuania":"LT","Luxembourg":"LU","Malta":"MT","Netherlands":"NL","Norway":"NO","Poland":"PL","Portugal":"PT","Romania":"RO","Slovakia":"SK","Slovenia":"SI","Spain":"ES","Sweden":"SE","Switzerland":"CH","New Zealand":"NZ" };
@@ -509,6 +450,9 @@ if (CONFIG.OPTIONS.length === 1) $("#qtyOpts").style.gridTemplateColumns = "1fr"
 
 function updateSummary(){
   const o = CONFIG.OPTIONS[+document.querySelector("input[name=qty]:checked").value];
+
+  $("#design2Box").hidden=$("#design2").disabled=o.qty===1;
+  $("#design2").required=o.qty===2;
   $("#sumSub").textContent = money(o.price);
   $("#sumShip").textContent = CONFIG.SHIPPING_COST ? money(CONFIG.SHIPPING_COST) : "Free";
   $("#sumTot").textContent = money(o.price + CONFIG.SHIPPING_COST);
@@ -516,26 +460,17 @@ function updateSummary(){
   return o;
 }
 $("#qtyOpts").addEventListener("change", updateSummary);
-const IMG_BY_D = { Dino: "rain/img/dino.jpg", Castle: "rain/img/castle.jpg", "Race Car": "rain/img/racecar.jpg" };
-function showDesign2(){ const two = CONFIG.OPTIONS[+document.querySelector("input[name=qty]:checked").value].qty > 1; $("#design2Box").style.display = two ? "" : "none"; $("#design2").required = two; }
-$("#qtyOpts").addEventListener("change", showDesign2); showDesign2();
-$$("#heroDesigns .dz").forEach(b => b.addEventListener("click", () => {
-  $$("#heroDesigns .dz").forEach(x => x.classList.remove("on")); b.classList.add("on");
-  const name = { dino: "Dino", castle: "Castle", racecar: "Race Car" }[b.dataset.d];
-  $("#design1").value = name; $(".hero .img-slot img").src = IMG_BY_D[name];
-  try { $(".paynext img").src = IMG_BY_D[name]; } catch(_) {}
-}));
-$("#design1").addEventListener("change", e => { try { $(".paynext img").src = IMG_BY_D[e.target.value]; } catch(_) {} });
 updateSummary();
 
 // tracking
-ttq_("ViewContent", { content_name: "Kids Rain Dome Umbrella", content_id: "rain-dome", content_type: "product", value: base.price, currency: "USD" });
+ttq_("ViewContent", { content_name: "Cozy Kitty Pyjamas", content_id: "cozy-kitty", content_type: "product", value: base.price, currency: "USD" });
 
 // all Buy Now buttons → scroll to form
 $$(".buy").forEach(b => b.addEventListener("click", () => {
+
+  if(b.dataset.cta==="duo"){$("#qtyOpts input[value='1']").checked=true;updateSummary()}
   ttq_("ClickButton", { content_name: b.dataset.cta });
   $("#order").scrollIntoView({ behavior: "smooth" });
-  setTimeout(() => $("#firstName").focus({ preventScroll: true }), 700);
 }));
 
 // sticky bar: show after hero, hide when the form is visible
@@ -547,7 +482,7 @@ heroObs.observe($(".hero")); formObs.observe($("#order"));
 
 // form submit
 let started = false;
-$("#orderForm").addEventListener("focusin", () => { if (!started) { started = true; ttq_("InitiateCheckout", { value: base.price, currency: "USD" }); } });
+$("#orderForm").addEventListener("focusin", () => { if (!started) { started = true; ttq_("InitiateCheckout", { value: updateSummary().price, currency: "USD" }); } });
 
 $("#orderForm").addEventListener("submit", async e => {
   e.preventDefault();
@@ -574,7 +509,9 @@ $("#orderForm").addEventListener("submit", async e => {
     order_id: "ORD-" + Date.now().toString(36).toUpperCase(),
     page: location.pathname,
     date: new Date().toISOString(),
-    product: "Kids Rain Dome Umbrella",
+    product: "Cozy Kitty Pyjamas",
+
+    sizes: [data.design1,data.design2].filter(Boolean).join(" + "),
     color: data.design1 + (opt.qty > 1 ? " + " + (data.design2 || data.design1) : ""),
     offer: opt.label, quantity: opt.qty, total: opt.price + CONFIG.SHIPPING_COST,
     first_name: data.firstName, last_name: data.lastName, email: data.email, phone: data.phone,
